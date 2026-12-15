@@ -245,7 +245,7 @@ def render_category_donut(cat_df: pd.DataFrame) -> None:
     else:
         fig = go.Figure(
             data=[
-                go.Pie(
+                go.Pie(textposition="inside"
                     labels=cat_df["categoria"],
                     values=cat_df["valor"],
                     hole=0.58,
