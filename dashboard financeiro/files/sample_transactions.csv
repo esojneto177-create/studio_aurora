@@ -1,0 +1,1820 @@
+data,descricao,valor,tipo,categoria,conta,status
+2024-12-02,Meta Ads - campanha própria,530.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2024-12-03,Almoço com cliente,167.48,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-03,Tarifas bancárias,28.85,saida,Despesas Operacionais,Conta Corrente,realizado
+2024-12-05,Projeto Branding - Construtora Pilar (entrada 50%),4100.00,entrada,Projetos,Conta Corrente,realizado
+2024-12-05,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2024-12-05,Retainer mensal - Gráfica Rápida,3000.00,entrada,Retainers,Conta Corrente,realizado
+2024-12-05,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2024-12-05,Café e copa,272.39,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-05,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-05,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-05,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-05,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-05,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-05,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-05,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-05,Transporte / Uber,33.55,saida,Despesas Operacionais,Conta Corrente,realizado
+2024-12-06,Correios e entregas,60.55,saida,Despesas Operacionais,Conta Corrente,realizado
+2024-12-09,Projeto Landing page - Auto Center Veloz (entrada 50%),5200.00,entrada,Projetos,Conta Corrente,realizado
+2024-12-09,Retainer mensal - DeltaTech Soluções,12000.00,entrada,Retainers,Conta Corrente,realizado
+2024-12-09,Assinatura Adobe Creative Cloud,1954.01,saida,Software e SaaS,Cartão Corporativo,realizado
+2024-12-09,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2024-12-09,Café e copa,278.05,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-09,Freelancer Motion designer - Marina S.,600.00,saida,Freelancers,Conta Corrente,realizado
+2024-12-09,Google Ads - campanha própria,570.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2024-12-09,Material de escritório,163.02,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2024-12-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2024-12-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2024-12-10,Material de escritório,75.16,saida,Despesas Operacionais,Conta Corrente,realizado
+2024-12-12,Projeto E-commerce - DeltaTech Soluções (entrada 50%),4400.00,entrada,Projetos,Conta Corrente,realizado
+2024-12-12,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2024-12-12,Assinatura Notion,185.21,saida,Software e SaaS,Cartão Corporativo,realizado
+2024-12-12,Assinatura Slack,308.94,saida,Software e SaaS,Cartão Corporativo,realizado
+2024-12-12,Energia elétrica,492.69,saida,Contas Fixas,Conta Corrente,realizado
+2024-12-12,Manutenção e limpeza,313.02,saida,Despesas Operacionais,Conta Corrente,realizado
+2024-12-13,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2024-12-16,Assinatura Figma,526.64,saida,Software e SaaS,Cartão Corporativo,realizado
+2024-12-16,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2024-12-16,Material de escritório,358.86,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-16,Tarifas bancárias,31.42,saida,Despesas Operacionais,Conta Corrente,realizado
+2024-12-16,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2024-12-16,Transporte / Uber,32.86,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-17,Almoço com cliente,104.36,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-17,Correios e entregas,87.10,saida,Despesas Operacionais,Conta Corrente,realizado
+2024-12-17,Material de escritório,354.54,saida,Despesas Operacionais,Conta Corrente,realizado
+2024-12-17,Material de escritório,130.77,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-17,Tarifas bancárias,46.02,saida,Despesas Operacionais,Conta Corrente,realizado
+2024-12-18,Assinatura Semrush,703.47,saida,Software e SaaS,Cartão Corporativo,realizado
+2024-12-19,Freelancer Redator - Beatriz C.,2150.00,saida,Freelancers,Conta Corrente,realizado
+2024-12-19,Meta Ads - campanha própria,990.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2024-12-20,13º salário - Ana Souza,8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-20,13º salário - Bruno Lima,5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-20,13º salário - Carla Mendes,4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-20,13º salário - Diego Alves,3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-20,13º salário - Elisa Rocha,3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-20,13º salário - Felipe Costa,2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-20,13º salário - Gabriela Nunes,3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2024-12-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2024-12-20,Café e copa,166.69,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-20,FGTS e INSS patronal,7416.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2024-12-20,Google Ads - campanha própria,390.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2024-12-20,Simples Nacional (DAS),3230.00,saida,Impostos,Conta Corrente,realizado
+2024-12-23,Consultoria de marketing - Jardim Sabor Restaurante,2550.00,entrada,Consultorias,Conta Corrente,realizado
+2024-12-23,Assinatura Zoom,224.91,saida,Software e SaaS,Cartão Corporativo,realizado
+2024-12-23,Café e copa,235.65,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-23,Manutenção e limpeza,203.22,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-23,Material de escritório,132.56,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-23,Meta Ads - campanha própria,1320.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2024-12-24,Freelancer Dev front-end - Lucas M.,1400.00,saida,Freelancers,Conta Corrente,realizado
+2024-12-24,Freelancer Redator - João V.,1200.00,saida,Freelancers,Conta Corrente,realizado
+2024-12-24,Meta Ads - campanha própria,890.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2024-12-25,Assinatura Hospedagem e Cloud,386.19,saida,Software e SaaS,Cartão Corporativo,realizado
+2024-12-27,Transporte / Uber,91.47,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2024-12-30,Mentoria de redes sociais - Padaria Trigo Dourado,1450.00,entrada,Consultorias,Conta Corrente,realizado
+2024-12-30,Projeto Site institucional - Studio Pilates Corpo,7800.00,entrada,Projetos,Conta Corrente,realizado
+2024-12-30,Rendimento CDB reserva,268.91,entrada,Rendimentos,Reserva (CDB),realizado
+2024-12-30,Freelancer Fotógrafo - Beatriz C.,1750.00,saida,Freelancers,Conta Corrente,realizado
+2024-12-30,Freelancer Videomaker - Marina S.,1700.00,saida,Freelancers,Conta Corrente,realizado
+2025-01-01,Almoço com cliente,110.71,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-01-01,Google Ads - campanha própria,1220.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-01-03,Almoço com cliente,141.16,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-01-03,LinkedIn Ads - campanha própria,1520.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-01-06,Projeto Branding - Construtora Pilar (entrega 50%),4150.00,entrada,Projetos,Conta Corrente,realizado
+2025-01-06,Projeto Identidade visual - Clínica Vida Plena (entrada 50%),3250.00,entrada,Projetos,Conta Corrente,realizado
+2025-01-06,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2025-01-06,Retainer mensal - Gráfica Rápida,3000.00,entrada,Retainers,Conta Corrente,realizado
+2025-01-06,Almoço com cliente,248.61,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-01-06,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-01-06,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-01-06,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-01-06,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-01-06,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-01-06,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-01-06,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-01-06,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-01-06,Transporte / Uber,107.41,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-01-08,Projeto Landing page - Auto Center Veloz (entrega 50%),5200.00,entrada,Projetos,Conta Corrente,realizado
+2025-01-08,Assinatura Adobe Creative Cloud,1881.12,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-01-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-01-08,Google Ads - campanha própria,530.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-01-09,Retainer mensal - DeltaTech Soluções,12000.00,entrada,Retainers,Conta Corrente,realizado
+2025-01-09,Retainer mensal - Escola Horizonte,4100.00,entrada,Retainers,Conta Corrente,realizado
+2025-01-09,Freelancer Ilustrador - Paula R.,2850.00,saida,Freelancers,Conta Corrente,realizado
+2025-01-09,Tarifas bancárias,48.06,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-01-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-01-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-01-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2025-01-13,Auditoria de SEO - Farmácia Popular Norte,1400.00,entrada,Consultorias,Conta Corrente,realizado
+2025-01-13,Projeto E-commerce - DeltaTech Soluções (entrega 50%),4400.00,entrada,Projetos,Conta Corrente,realizado
+2025-01-13,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2025-01-13,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2025-01-13,Almoço com cliente,180.23,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-01-13,Assinatura Notion,186.27,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-01-13,Assinatura Slack,309.62,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-01-13,Correios e entregas,74.93,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-01-13,Energia elétrica,449.82,saida,Contas Fixas,Conta Corrente,realizado
+2025-01-13,Meta Ads - campanha própria,1580.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-01-14,Manutenção e limpeza,198.24,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-01-15,Assinatura Figma,547.23,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-01-15,Correios e entregas,36.57,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-01-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-01-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-01-15,Transporte / Uber,115.78,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-01-16,Consultoria de marketing - Studio Pilates Corpo,1550.00,entrada,Consultorias,Conta Corrente,realizado
+2025-01-16,Projeto Branding - Gráfica Rápida,9250.00,entrada,Projetos,Conta Corrente,realizado
+2025-01-17,Tarifas bancárias,67.55,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-01-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-01-20,Assinatura Semrush,680.58,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-01-20,Café e copa,292.24,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-01-20,FGTS e INSS patronal,3708.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2025-01-20,Simples Nacional (DAS),5139.86,saida,Impostos,Conta Corrente,realizado
+2025-01-21,Café e copa,177.35,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-01-21,Freelancer Fotógrafo - Thiago P.,1100.00,saida,Freelancers,Conta Corrente,realizado
+2025-01-21,LinkedIn Ads - campanha própria,1040.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-01-22,Assinatura Zoom,211.91,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-01-22,Google Ads - campanha própria,490.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-01-24,Manutenção e limpeza,190.84,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-01-24,Material de escritório,75.79,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-01-27,Projeto Vídeo institucional - Escola Horizonte (entrada 50%),11250.00,entrada,Projetos,Conta Corrente,realizado
+2025-01-27,Assinatura Hospedagem e Cloud,365.43,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-01-27,Café e copa,124.30,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-01-27,Correios e entregas,60.68,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-01-27,Correios e entregas,70.08,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-01-27,Correios e entregas,21.74,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-01-27,Material de escritório,245.06,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-01-28,Rendimento CDB reserva,408.70,entrada,Rendimentos,Reserva (CDB),realizado
+2025-02-03,LinkedIn Ads - campanha própria,1680.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-02-04,Manutenção e limpeza,189.51,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-05,Projeto Identidade visual - Clínica Vida Plena (entrega 50%),3250.00,entrada,Projetos,Conta Corrente,realizado
+2025-02-05,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2025-02-05,Retainer mensal - Gráfica Rápida,3000.00,entrada,Retainers,Conta Corrente,realizado
+2025-02-05,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-02-05,Café e copa,116.67,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-02-05,Correios e entregas,59.55,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-05,Freelancer Fotógrafo - Beatriz C.,1200.00,saida,Freelancers,Conta Corrente,realizado
+2025-02-05,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-02-05,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-02-05,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-02-05,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-02-05,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-02-05,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-02-05,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-02-06,Projeto Site institucional - Jardim Sabor Restaurante (entrada 50%),3700.00,entrada,Projetos,Conta Corrente,realizado
+2025-02-07,Transporte / Uber,115.14,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-10,Projeto Campanha de lançamento - Kappa Engenharia (entrada 50%),3950.00,entrada,Projetos,Conta Corrente,realizado
+2025-02-10,Retainer mensal - DeltaTech Soluções,12000.00,entrada,Retainers,Conta Corrente,realizado
+2025-02-10,Retainer mensal - Escola Horizonte,4100.00,entrada,Retainers,Conta Corrente,realizado
+2025-02-10,Assinatura Adobe Creative Cloud,2008.68,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-02-10,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-02-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-02-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-02-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2025-02-10,Meta Ads - campanha própria,1520.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-02-11,Freelancer Fotógrafo - Rafael T.,1600.00,saida,Freelancers,Conta Corrente,realizado
+2025-02-12,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2025-02-12,Assinatura Notion,192.20,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-02-12,Assinatura Slack,324.63,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-02-12,Energia elétrica,436.82,saida,Contas Fixas,Conta Corrente,realizado
+2025-02-12,Tarifas bancárias,78.70,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-02-13,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2025-02-14,Retainer mensal - Farmácia Popular Norte,3600.00,entrada,Retainers,Conta Corrente,realizado
+2025-02-14,Material de escritório,217.69,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-17,Projeto Landing page - DeltaTech Soluções (entrada 50%),7400.00,entrada,Projetos,Conta Corrente,realizado
+2025-02-17,Assinatura Figma,527.64,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-02-17,Correios e entregas,85.52,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-17,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-02-17,Manutenção e limpeza,358.86,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-17,Manutenção e limpeza,193.59,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-17,Meta Ads - campanha própria,1230.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-02-17,Meta Ads - campanha própria,890.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-02-17,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-02-18,Assinatura Semrush,666.97,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-02-18,Transporte / Uber,59.60,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-02-20,FGTS e INSS patronal,3708.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2025-02-20,LinkedIn Ads - campanha própria,1500.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-02-20,Simples Nacional (DAS),6770.99,saida,Impostos,Conta Corrente,realizado
+2025-02-21,Projeto Identidade visual - Auto Center Veloz,8750.00,entrada,Projetos,Conta Corrente,realizado
+2025-02-21,Almoço com cliente,221.63,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-21,Tarifas bancárias,27.13,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-02-21,Transporte / Uber,110.34,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-24,Assinatura Zoom,227.86,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-02-24,Meta Ads - campanha própria,560.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-02-24,Tarifas bancárias,26.58,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-02-24,Transporte / Uber,56.19,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-25,Assinatura Hospedagem e Cloud,383.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-02-26,Projeto Vídeo institucional - Escola Horizonte (entrega 50%),11250.00,entrada,Projetos,Conta Corrente,realizado
+2025-02-26,Café e copa,197.80,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-27,Almoço com cliente,226.15,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-02-27,Café e copa,242.72,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-27,Correios e entregas,37.74,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-02-27,Tarifas bancárias,27.13,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-02-28,Rendimento CDB reserva,223.56,entrada,Rendimentos,Reserva (CDB),realizado
+2025-03-03,Mentoria de redes sociais - Kappa Engenharia,1800.00,entrada,Consultorias,Conta Corrente,realizado
+2025-03-03,Almoço com cliente,210.63,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-03-03,Google Ads - campanha própria,1400.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-03-03,LinkedIn Ads - campanha própria,490.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-03-03,Tarifas bancárias,51.38,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-03-04,Tarifas bancárias,40.86,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-03-05,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2025-03-05,Retainer mensal - Gráfica Rápida,3000.00,entrada,Retainers,Conta Corrente,realizado
+2025-03-05,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-03-05,Café e copa,114.05,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-03-05,Google Ads - campanha própria,1870.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-03-05,Material de escritório,177.37,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-03-05,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-03-05,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-03-05,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-03-05,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-03-05,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-03-05,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-03-05,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-03-05,Transporte / Uber,42.44,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-03-07,Manutenção e limpeza,254.62,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-03-10,Projeto Site institucional - Jardim Sabor Restaurante (entrega 50%),3650.00,entrada,Projetos,Conta Corrente,realizado
+2025-03-10,Retainer mensal - DeltaTech Soluções,12000.00,entrada,Retainers,Conta Corrente,realizado
+2025-03-10,Retainer mensal - Escola Horizonte,4100.00,entrada,Retainers,Conta Corrente,realizado
+2025-03-10,Almoço com cliente,256.63,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-03-10,Almoço com cliente,193.87,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-03-10,Assinatura Adobe Creative Cloud,1809.90,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-03-10,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-03-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-03-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-03-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2025-03-12,Projeto Campanha de lançamento - Kappa Engenharia (entrega 50%),3950.00,entrada,Projetos,Conta Corrente,realizado
+2025-03-12,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2025-03-12,Retainer mensal - Hotel Brisa Mar,10000.00,entrada,Retainers,Conta Corrente,realizado
+2025-03-12,Assinatura Notion,190.31,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-03-12,Assinatura Slack,288.52,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-03-12,Energia elétrica,567.51,saida,Contas Fixas,Conta Corrente,realizado
+2025-03-13,Auditoria de SEO - Studio Pilates Corpo,1800.00,entrada,Consultorias,Conta Corrente,realizado
+2025-03-13,Consultoria de marketing - Farmácia Popular Norte,1400.00,entrada,Consultorias,Conta Corrente,realizado
+2025-03-13,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2025-03-13,Freelancer Fotógrafo - Lucas M.,850.00,saida,Freelancers,Conta Corrente,realizado
+2025-03-13,Google Ads - campanha própria,1660.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-03-14,Consultoria de marketing - Clínica Vida Plena,2400.00,entrada,Consultorias,Conta Corrente,realizado
+2025-03-14,Retainer mensal - Farmácia Popular Norte,3600.00,entrada,Retainers,Conta Corrente,realizado
+2025-03-14,Café e copa,220.29,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-03-14,Tarifas bancárias,28.94,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-03-17,Assinatura Figma,532.36,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-03-17,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-03-17,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-03-18,Assinatura Semrush,699.51,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-03-18,Manutenção e limpeza,353.38,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-03-18,Material de escritório,89.34,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-03-18,Transporte / Uber,63.83,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-03-19,Projeto Landing page - DeltaTech Soluções (entrega 50%),7450.00,entrada,Projetos,Conta Corrente,realizado
+2025-03-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-03-20,Café e copa,323.37,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-03-20,FGTS e INSS patronal,3708.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2025-03-20,Freelancer Ilustrador - Marina S.,3000.00,saida,Freelancers,Conta Corrente,realizado
+2025-03-20,Simples Nacional (DAS),6878.50,saida,Impostos,Conta Corrente,realizado
+2025-03-21,Café e copa,298.32,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-03-24,Consultoria de marketing - Ótica Visão Clara,2250.00,entrada,Consultorias,Conta Corrente,realizado
+2025-03-24,Assinatura Zoom,224.63,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-03-25,Assinatura Hospedagem e Cloud,381.58,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-03-26,Meta Ads - campanha própria,460.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-03-27,Projeto Branding - Clínica Vida Plena,5650.00,entrada,Projetos,Conta Corrente,realizado
+2025-03-27,Projeto Site institucional - Escola Horizonte (entrada 50%),2400.00,entrada,Projetos,Conta Corrente,realizado
+2025-03-27,Material de escritório,236.53,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-03-28,Rendimento CDB reserva,400.43,entrada,Rendimentos,Reserva (CDB),realizado
+2025-03-28,Freelancer Dev front-end - Marina S.,2800.00,saida,Freelancers,Conta Corrente,realizado
+2025-03-28,Transporte / Uber,99.49,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-04-01,Material de escritório,192.39,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-04-03,Projeto Branding - Construtora Pilar (entrada 50%),5200.00,entrada,Projetos,Conta Corrente,realizado
+2025-04-03,Almoço com cliente,233.41,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-04-07,Projeto Landing page - Farmácia Popular Norte,14200.00,entrada,Projetos,Conta Corrente,realizado
+2025-04-07,Projeto Landing page - Studio Pilates Corpo,5550.00,entrada,Projetos,Conta Corrente,realizado
+2025-04-07,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2025-04-07,Retainer mensal - Gráfica Rápida,3000.00,entrada,Retainers,Conta Corrente,realizado
+2025-04-07,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-04-07,Freelancer Redator - Rafael T.,2250.00,saida,Freelancers,Conta Corrente,realizado
+2025-04-07,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-04-07,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-04-07,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-04-07,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-04-07,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-04-07,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-04-07,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-04-07,Transporte / Uber,43.20,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-04-08,Assinatura Adobe Creative Cloud,1873.14,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-04-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-04-08,Transporte / Uber,85.21,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-04-09,Retainer mensal - DeltaTech Soluções,12000.00,entrada,Retainers,Conta Corrente,realizado
+2025-04-09,Retainer mensal - Escola Horizonte,4100.00,entrada,Retainers,Conta Corrente,realizado
+2025-04-09,Transporte / Uber,25.69,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-04-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-04-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-04-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2025-04-11,Mentoria de redes sociais - Construtora Pilar,3100.00,entrada,Consultorias,Conta Corrente,realizado
+2025-04-14,Auditoria de SEO - Bella Moda,1400.00,entrada,Consultorias,Conta Corrente,realizado
+2025-04-14,Projeto Identidade visual - Farmácia Popular Norte (entrada 50%),5950.00,entrada,Projetos,Conta Corrente,realizado
+2025-04-14,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2025-04-14,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2025-04-14,Retainer mensal - Farmácia Popular Norte,3600.00,entrada,Retainers,Conta Corrente,realizado
+2025-04-14,Retainer mensal - Hotel Brisa Mar,10000.00,entrada,Retainers,Conta Corrente,realizado
+2025-04-14,Assinatura Notion,189.51,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-04-14,Assinatura Slack,310.93,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-04-14,Energia elétrica,549.30,saida,Contas Fixas,Conta Corrente,realizado
+2025-04-14,Google Ads - campanha própria,1460.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-04-14,Google Ads - campanha própria,610.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-04-14,Google Ads - campanha própria,1670.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-04-14,Manutenção e limpeza,365.85,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-04-14,Transporte / Uber,105.94,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-04-15,Assinatura Figma,552.81,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-04-15,Google Ads - campanha própria,950.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-04-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-04-15,Manutenção e limpeza,281.52,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-04-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-04-15,Transporte / Uber,80.78,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-04-16,Manutenção e limpeza,428.68,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-04-18,Assinatura Semrush,697.13,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-04-18,Manutenção e limpeza,371.17,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-04-21,Projeto Site institucional - Ótica Visão Clara,3000.00,entrada,Projetos,Conta Corrente,realizado
+2025-04-21,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-04-21,Café e copa,278.96,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-04-21,FGTS e INSS patronal,3708.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2025-04-21,Manutenção e limpeza,264.34,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-04-21,Simples Nacional (DAS),7271.79,saida,Impostos,Conta Corrente,realizado
+2025-04-22,Assinatura Zoom,224.41,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-04-22,Manutenção e limpeza,270.98,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-04-22,Tarifas bancárias,87.75,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-04-24,Almoço com cliente,174.80,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-04-25,Projeto Landing page - Jardim Sabor Restaurante,11700.00,entrada,Projetos,Conta Corrente,realizado
+2025-04-25,Assinatura Hospedagem e Cloud,372.15,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-04-25,Café e copa,265.08,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-04-28,Projeto Site institucional - Escola Horizonte (entrega 50%),2350.00,entrada,Projetos,Conta Corrente,realizado
+2025-04-28,Projeto Vídeo institucional - Jardim Sabor Restaurante,35000.00,entrada,Projetos,Conta Corrente,realizado
+2025-04-28,Rendimento CDB reserva,345.04,entrada,Rendimentos,Reserva (CDB),realizado
+2025-04-28,Correios e entregas,53.43,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-04-28,Meta Ads - campanha própria,1180.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-04-28,Meta Ads - campanha própria,1790.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-04-28,Tarifas bancárias,67.31,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-04-28,Transporte / Uber,52.38,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-05-01,Café e copa,237.67,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-05-02,Transporte / Uber,31.23,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-05-05,Projeto Branding - Construtora Pilar (entrega 50%),5200.00,entrada,Projetos,Conta Corrente,realizado
+2025-05-05,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2025-05-05,Retainer mensal - Gráfica Rápida,3000.00,entrada,Retainers,Conta Corrente,realizado
+2025-05-05,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-05-05,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-05-05,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-05-05,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-05-05,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-05-05,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-05-05,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-05-05,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-05-06,Café e copa,88.53,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-05-07,Retainer mensal - Imobiliária Central,6900.00,entrada,Retainers,Conta Corrente,realizado
+2025-05-07,Transporte / Uber,111.36,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-05-08,Almoço com cliente,224.64,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-05-08,Assinatura Adobe Creative Cloud,1809.27,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-05-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-05-08,Freelancer Redator - Lucas M.,3150.00,saida,Freelancers,Conta Corrente,realizado
+2025-05-08,Meta Ads - campanha própria,440.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-05-08,Meta Ads - campanha própria,1590.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-05-09,Retainer mensal - DeltaTech Soluções,12000.00,entrada,Retainers,Conta Corrente,realizado
+2025-05-09,Retainer mensal - Escola Horizonte,4100.00,entrada,Retainers,Conta Corrente,realizado
+2025-05-09,Compra de Notebook,8980.00,saida,Equipamentos e Estrutura,Cartão Corporativo,realizado
+2025-05-12,Consultoria de marketing - Auto Center Veloz,750.00,entrada,Consultorias,Conta Corrente,realizado
+2025-05-12,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2025-05-12,Retainer mensal - Hotel Brisa Mar,10000.00,entrada,Retainers,Conta Corrente,realizado
+2025-05-12,Almoço com cliente,124.34,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-05-12,Assinatura Notion,185.40,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-05-12,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-05-12,Assinatura Slack,314.15,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-05-12,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-05-12,Energia elétrica,542.07,saida,Contas Fixas,Conta Corrente,realizado
+2025-05-12,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2025-05-12,Tarifas bancárias,51.53,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-05-12,Transporte / Uber,108.06,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-05-13,Auditoria de SEO - Escola Horizonte,700.00,entrada,Consultorias,Conta Corrente,realizado
+2025-05-13,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2025-05-13,Tarifas bancárias,22.69,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-05-13,Tarifas bancárias,58.71,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-05-14,Projeto Identidade visual - Farmácia Popular Norte (entrega 50%),5950.00,entrada,Projetos,Conta Corrente,realizado
+2025-05-14,Retainer mensal - Farmácia Popular Norte,3600.00,entrada,Retainers,Conta Corrente,realizado
+2025-05-15,Assinatura Figma,519.22,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-05-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-05-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-05-15,Transporte / Uber,81.12,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-05-16,Consultoria de marketing - Pet Shop Amigo Fiel,2700.00,entrada,Consultorias,Conta Corrente,realizado
+2025-05-16,Café e copa,311.16,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-05-19,Assinatura Semrush,704.78,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-05-19,Correios e entregas,36.90,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-05-19,Freelancer Videomaker - João V.,1700.00,saida,Freelancers,Conta Corrente,realizado
+2025-05-19,Google Ads - campanha própria,1650.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-05-19,LinkedIn Ads - campanha própria,410.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-05-19,Transporte / Uber,73.71,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-05-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-05-20,FGTS e INSS patronal,3708.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2025-05-20,Freelancer Ilustrador - Paula R.,1550.00,saida,Freelancers,Conta Corrente,realizado
+2025-05-20,Manutenção e limpeza,279.48,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-05-20,Simples Nacional (DAS),11916.58,saida,Impostos,Conta Corrente,realizado
+2025-05-21,Freelancer Motion designer - Beatriz C.,2900.00,saida,Freelancers,Conta Corrente,realizado
+2025-05-22,Assinatura Zoom,221.59,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-05-22,Correios e entregas,53.34,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-05-23,Material de escritório,307.78,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-05-26,Projeto Branding - Jardim Sabor Restaurante (entrada 50%),3200.00,entrada,Projetos,Conta Corrente,realizado
+2025-05-26,Assinatura Hospedagem e Cloud,373.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-05-26,Café e copa,97.62,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-05-27,Tarifas bancárias,76.40,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-05-27,Tarifas bancárias,27.73,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-05-28,Rendimento CDB reserva,206.23,entrada,Rendimentos,Reserva (CDB),realizado
+2025-05-28,Tarifas bancárias,70.59,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-06-02,Correios e entregas,36.19,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-06-02,Freelancer Videomaker - Beatriz C.,3050.00,saida,Freelancers,Conta Corrente,realizado
+2025-06-02,Google Ads - campanha própria,400.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-06-03,Café e copa,287.68,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-06-04,Correios e entregas,20.28,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-06-05,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2025-06-05,Retainer mensal - Gráfica Rápida,3000.00,entrada,Retainers,Conta Corrente,realizado
+2025-06-05,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-06-05,Manutenção e limpeza,191.59,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-06-05,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-06-05,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-06-05,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-06-05,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-06-05,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-06-05,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-06-05,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-06-05,Salário - Henrique Dias (Desenvolvedor Web),5600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-06-06,Retainer mensal - Jardim Sabor Restaurante,3800.00,entrada,Retainers,Conta Corrente,realizado
+2025-06-09,Retainer mensal - DeltaTech Soluções,12000.00,entrada,Retainers,Conta Corrente,realizado
+2025-06-09,Retainer mensal - Escola Horizonte,4100.00,entrada,Retainers,Conta Corrente,realizado
+2025-06-09,Retainer mensal - Imobiliária Central,6900.00,entrada,Retainers,Conta Corrente,realizado
+2025-06-09,Assinatura Adobe Creative Cloud,1801.35,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-06-09,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-06-09,Freelancer Motion designer - Beatriz C.,3050.00,saida,Freelancers,Conta Corrente,realizado
+2025-06-09,Material de escritório,147.83,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-06-10,Almoço com cliente,232.16,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-06-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-06-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-06-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2025-06-11,Almoço com cliente,242.54,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-06-12,Consultoria de marketing - Bella Moda,600.00,entrada,Consultorias,Conta Corrente,realizado
+2025-06-12,Consultoria de marketing - Farmácia Popular Norte,600.00,entrada,Consultorias,Conta Corrente,realizado
+2025-06-12,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2025-06-12,Retainer mensal - Hotel Brisa Mar,10000.00,entrada,Retainers,Conta Corrente,realizado
+2025-06-12,Almoço com cliente,195.70,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-06-12,Assinatura Notion,188.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-06-12,Assinatura Slack,316.38,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-06-12,Energia elétrica,497.48,saida,Contas Fixas,Conta Corrente,realizado
+2025-06-13,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2025-06-13,Google Ads - campanha própria,450.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-06-16,Retainer mensal - Farmácia Popular Norte,3600.00,entrada,Retainers,Conta Corrente,realizado
+2025-06-16,Assinatura Figma,523.44,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-06-16,Google Ads - campanha própria,1360.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-06-16,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-06-16,Manutenção e limpeza,349.13,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-06-16,Manutenção e limpeza,254.82,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-06-16,Material de escritório,270.39,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-06-16,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-06-16,Transporte / Uber,82.07,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-06-18,Assinatura Semrush,688.01,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-06-19,Correios e entregas,32.11,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-06-20,Almoço com cliente,213.28,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-06-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-06-20,FGTS e INSS patronal,4380.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2025-06-20,Google Ads - campanha própria,1660.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-06-20,Simples Nacional (DAS),6630.53,saida,Impostos,Conta Corrente,realizado
+2025-06-23,Projeto Site institucional - Construtora Pilar,8250.00,entrada,Projetos,Conta Corrente,realizado
+2025-06-23,Assinatura Zoom,227.44,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-06-23,Café e copa,226.48,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-06-23,Transporte / Uber,97.05,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-06-24,Correios e entregas,62.75,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-06-25,Projeto Branding - Jardim Sabor Restaurante (entrega 50%),3200.00,entrada,Projetos,Conta Corrente,realizado
+2025-06-25,Assinatura Hospedagem e Cloud,354.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-06-25,Meta Ads - campanha própria,700.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-06-25,Transporte / Uber,57.92,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-06-26,Google Ads - campanha própria,430.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-06-26,Tarifas bancárias,94.48,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-06-30,Rendimento CDB reserva,301.96,entrada,Rendimentos,Reserva (CDB),realizado
+2025-06-30,Material de escritório,126.45,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-07-02,Almoço com cliente,253.09,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-07-02,Freelancer Redator - Thiago P.,3350.00,saida,Freelancers,Conta Corrente,realizado
+2025-07-03,Material de escritório,339.55,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-07-03,Transporte / Uber,83.59,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-07-04,Transporte / Uber,77.53,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-07-07,Projeto Landing page - Hotel Brisa Mar (entrada 50%),2300.00,entrada,Projetos,Conta Corrente,realizado
+2025-07-07,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2025-07-07,Retainer mensal - Gráfica Rápida,3000.00,entrada,Retainers,Conta Corrente,realizado
+2025-07-07,Retainer mensal - Imobiliária Central,6900.00,entrada,Retainers,Conta Corrente,realizado
+2025-07-07,Retainer mensal - Jardim Sabor Restaurante,3800.00,entrada,Retainers,Conta Corrente,realizado
+2025-07-07,Almoço com cliente,110.51,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-07-07,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-07-07,Café e copa,223.58,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-07-07,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-07-07,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-07-07,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-07-07,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-07-07,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-07-07,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-07-07,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-07-07,Salário - Henrique Dias (Desenvolvedor Web),5600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-07-08,Assinatura Adobe Creative Cloud,1868.46,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-07-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-07-08,Material de escritório,300.03,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-07-08,Transporte / Uber,42.65,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-07-09,Retainer mensal - DeltaTech Soluções,12000.00,entrada,Retainers,Conta Corrente,realizado
+2025-07-09,Retainer mensal - Escola Horizonte,4100.00,entrada,Retainers,Conta Corrente,realizado
+2025-07-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-07-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-07-10,Google Ads - campanha própria,1150.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-07-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2025-07-11,Mentoria de redes sociais - Studio Pilates Corpo,1950.00,entrada,Consultorias,Conta Corrente,realizado
+2025-07-11,LinkedIn Ads - campanha própria,900.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-07-14,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2025-07-14,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2025-07-14,Retainer mensal - Farmácia Popular Norte,3600.00,entrada,Retainers,Conta Corrente,realizado
+2025-07-14,Retainer mensal - Hotel Brisa Mar,10000.00,entrada,Retainers,Conta Corrente,realizado
+2025-07-14,Almoço com cliente,210.74,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-07-14,Assinatura Notion,184.90,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-07-14,Assinatura Slack,303.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-07-14,Energia elétrica,405.11,saida,Contas Fixas,Conta Corrente,realizado
+2025-07-14,Google Ads - campanha própria,900.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-07-14,Manutenção e limpeza,404.88,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-07-15,Assinatura Figma,534.71,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-07-15,Café e copa,132.64,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-07-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-07-15,LinkedIn Ads - campanha própria,640.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-07-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-07-16,Transporte / Uber,49.06,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-07-18,Assinatura Semrush,719.55,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-07-18,Google Ads - campanha própria,1180.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-07-21,Auditoria de SEO - Bella Moda,2650.00,entrada,Consultorias,Conta Corrente,realizado
+2025-07-21,Projeto Site institucional - Ótica Visão Clara,10100.00,entrada,Projetos,Conta Corrente,realizado
+2025-07-21,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-07-21,Café e copa,163.95,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-07-21,FGTS e INSS patronal,4380.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2025-07-21,Material de escritório,77.64,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-07-21,Simples Nacional (DAS),6464.42,saida,Impostos,Conta Corrente,realizado
+2025-07-22,Assinatura Zoom,232.13,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-07-23,Projeto Site institucional - Kappa Engenharia (entrada 50%),4900.00,entrada,Projetos,Conta Corrente,realizado
+2025-07-24,Almoço com cliente,147.68,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-07-24,Material de escritório,180.61,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-07-25,Mentoria de redes sociais - Gráfica Rápida,2900.00,entrada,Consultorias,Conta Corrente,realizado
+2025-07-25,Assinatura Hospedagem e Cloud,376.17,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-07-25,Transporte / Uber,118.53,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-07-28,Rendimento CDB reserva,316.78,entrada,Rendimentos,Reserva (CDB),realizado
+2025-07-28,Correios e entregas,25.03,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-07-28,LinkedIn Ads - campanha própria,1330.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-07-28,Material de escritório,129.94,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-08-01,Transporte / Uber,43.79,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-08-04,Projeto Campanha de lançamento - Farmácia Popular Norte,7150.00,entrada,Projetos,Conta Corrente,realizado
+2025-08-04,LinkedIn Ads - campanha própria,1290.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-08-05,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2025-08-05,Retainer mensal - Gráfica Rápida,3000.00,entrada,Retainers,Conta Corrente,realizado
+2025-08-05,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-08-05,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-08-05,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-08-05,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-08-05,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-08-05,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-08-05,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-08-05,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-08-05,Salário - Henrique Dias (Desenvolvedor Web),5600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-08-06,Consultoria de marketing - Gráfica Rápida,1850.00,entrada,Consultorias,Conta Corrente,realizado
+2025-08-06,Projeto Landing page - Hotel Brisa Mar (entrega 50%),2250.00,entrada,Projetos,Conta Corrente,realizado
+2025-08-06,Retainer mensal - Jardim Sabor Restaurante,3800.00,entrada,Retainers,Conta Corrente,realizado
+2025-08-06,Manutenção e limpeza,381.46,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-08-07,Retainer mensal - Imobiliária Central,6900.00,entrada,Retainers,Conta Corrente,realizado
+2025-08-08,Assinatura Adobe Creative Cloud,1902.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-08-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-08-08,Freelancer Motion designer - Paula R.,700.00,saida,Freelancers,Conta Corrente,realizado
+2025-08-08,Material de escritório,349.51,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-08-08,Tarifas bancárias,30.40,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-08-11,Retainer mensal - DeltaTech Soluções,12000.00,entrada,Retainers,Conta Corrente,realizado
+2025-08-11,Retainer mensal - Escola Horizonte,4100.00,entrada,Retainers,Conta Corrente,realizado
+2025-08-11,Retainer mensal - Kappa Engenharia,9200.00,entrada,Retainers,Conta Corrente,realizado
+2025-08-11,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-08-11,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-08-11,Google Ads - campanha própria,1350.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-08-11,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2025-08-11,Manutenção e limpeza,283.04,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-08-12,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2025-08-12,Assinatura Notion,192.80,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-08-12,Assinatura Slack,318.24,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-08-12,Energia elétrica,408.55,saida,Contas Fixas,Conta Corrente,realizado
+2025-08-13,Auditoria de SEO - Ótica Visão Clara,950.00,entrada,Consultorias,Conta Corrente,realizado
+2025-08-13,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2025-08-13,Café e copa,85.68,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-08-13,Tarifas bancárias,86.94,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-08-14,Retainer mensal - Farmácia Popular Norte,3600.00,entrada,Retainers,Conta Corrente,realizado
+2025-08-15,Assinatura Figma,559.44,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-08-15,Correios e entregas,49.35,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-08-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-08-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-08-18,Assinatura Semrush,695.99,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-08-18,Freelancer Motion designer - Marina S.,1700.00,saida,Freelancers,Conta Corrente,realizado
+2025-08-18,IPTU e seguro anual do escritório,6500.00,saida,Contas Fixas,Conta Corrente,realizado
+2025-08-18,Tarifas bancárias,73.98,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-08-19,Almoço com cliente,96.84,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-08-19,Freelancer Motion designer - João V.,2700.00,saida,Freelancers,Conta Corrente,realizado
+2025-08-19,Manutenção e limpeza,462.69,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-08-19,Material de escritório,178.77,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-08-19,Tarifas bancárias,29.70,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-08-19,Transporte / Uber,69.91,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-08-19,Transporte / Uber,87.98,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-08-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-08-20,FGTS e INSS patronal,4380.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2025-08-20,LinkedIn Ads - campanha própria,420.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-08-20,Simples Nacional (DAS),7498.43,saida,Impostos,Conta Corrente,realizado
+2025-08-21,Manutenção e limpeza,325.37,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-08-22,Projeto Site institucional - Kappa Engenharia (entrega 50%),4850.00,entrada,Projetos,Conta Corrente,realizado
+2025-08-22,Assinatura Zoom,217.65,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-08-22,Freelancer Redator - Thiago P.,3500.00,saida,Freelancers,Conta Corrente,realizado
+2025-08-22,Material de escritório,123.87,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-08-25,Assinatura Hospedagem e Cloud,383.83,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-08-25,Freelancer Fotógrafo - Beatriz C.,950.00,saida,Freelancers,Conta Corrente,realizado
+2025-08-25,Meta Ads - campanha própria,550.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-08-27,Auditoria de SEO - Pet Shop Amigo Fiel,1050.00,entrada,Consultorias,Conta Corrente,realizado
+2025-08-27,Mentoria de redes sociais - Gráfica Rápida,1250.00,entrada,Consultorias,Conta Corrente,realizado
+2025-08-27,Correios e entregas,32.41,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-08-27,Manutenção e limpeza,234.19,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-08-28,Rendimento CDB reserva,187.21,entrada,Rendimentos,Reserva (CDB),realizado
+2025-09-01,Projeto Branding - Farmácia Popular Norte,10800.00,entrada,Projetos,Conta Corrente,realizado
+2025-09-01,Google Ads - campanha própria,1270.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-09-01,Tarifas bancárias,27.14,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-09-02,Manutenção e limpeza,421.63,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-09-04,Café e copa,149.13,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-09-05,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2025-09-05,Retainer mensal - Gráfica Rápida,3000.00,entrada,Retainers,Conta Corrente,realizado
+2025-09-05,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-09-05,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-09-05,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-09-05,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-09-05,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-09-05,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-09-05,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-09-05,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-09-05,Salário - Henrique Dias (Desenvolvedor Web),5600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-09-05,Transporte / Uber,109.84,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-09-08,Consultoria de marketing - Kappa Engenharia,2700.00,entrada,Consultorias,Conta Corrente,realizado
+2025-09-08,Projeto Branding - Loja Nova Era,6300.00,entrada,Projetos,Conta Corrente,realizado
+2025-09-08,Retainer mensal - Hotel Brisa Mar,10000.00,entrada,Retainers,Conta Corrente,realizado
+2025-09-08,Retainer mensal - Imobiliária Central,6900.00,entrada,Retainers,Conta Corrente,realizado
+2025-09-08,Retainer mensal - Jardim Sabor Restaurante,3800.00,entrada,Retainers,Conta Corrente,realizado
+2025-09-08,Assinatura Adobe Creative Cloud,1886.58,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-09-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-09-09,Retainer mensal - Escola Horizonte,4100.00,entrada,Retainers,Conta Corrente,realizado
+2025-09-09,Tarifas bancárias,51.86,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-09-10,Retainer mensal - Kappa Engenharia,9200.00,entrada,Retainers,Conta Corrente,realizado
+2025-09-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-09-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-09-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2025-09-10,Tarifas bancárias,60.04,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-09-10,Transporte / Uber,72.90,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-09-11,Café e copa,158.93,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-09-11,LinkedIn Ads - campanha própria,670.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-09-12,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2025-09-12,Retainer mensal - Hotel Brisa Mar,10000.00,entrada,Retainers,Conta Corrente,realizado
+2025-09-12,Assinatura Notion,192.59,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-09-12,Assinatura Slack,300.03,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-09-12,Café e copa,266.58,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-09-12,Energia elétrica,420.25,saida,Contas Fixas,Conta Corrente,realizado
+2025-09-12,LinkedIn Ads - campanha própria,1770.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-09-12,Manutenção e limpeza,397.11,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-09-15,Consultoria de marketing - Farmácia Popular Norte,1650.00,entrada,Consultorias,Conta Corrente,realizado
+2025-09-15,Projeto Landing page - Construtora Pilar (entrada 50%),6250.00,entrada,Projetos,Conta Corrente,realizado
+2025-09-15,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2025-09-15,Retainer mensal - Farmácia Popular Norte,3600.00,entrada,Retainers,Conta Corrente,realizado
+2025-09-15,Assinatura Figma,563.41,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-09-15,Freelancer Motion designer - Rafael T.,2000.00,saida,Freelancers,Conta Corrente,realizado
+2025-09-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-09-15,Material de escritório,40.18,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-09-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-09-16,Café e copa,86.91,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-09-16,Tarifas bancárias,81.44,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-09-18,Assinatura Semrush,688.40,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-09-19,Mentoria de redes sociais - Studio Pilates Corpo,1350.00,entrada,Consultorias,Conta Corrente,realizado
+2025-09-22,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-09-22,Assinatura Zoom,218.70,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-09-22,Correios e entregas,77.49,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-09-22,FGTS e INSS patronal,4380.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2025-09-22,Freelancer Videomaker - Rafael T.,2450.00,saida,Freelancers,Conta Corrente,realizado
+2025-09-22,Manutenção e limpeza,205.44,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-09-22,Simples Nacional (DAS),6956.16,saida,Impostos,Conta Corrente,realizado
+2025-09-24,Almoço com cliente,95.92,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-09-24,Freelancer Motion designer - Thiago P.,1050.00,saida,Freelancers,Conta Corrente,realizado
+2025-09-25,Assinatura Hospedagem e Cloud,367.29,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-09-29,Projeto Campanha de lançamento - Kappa Engenharia (entrada 50%),6200.00,entrada,Projetos,Conta Corrente,realizado
+2025-09-29,Projeto Identidade visual - Jardim Sabor Restaurante (entrada 50%),4250.00,entrada,Projetos,Conta Corrente,realizado
+2025-09-29,Rendimento CDB reserva,386.54,entrada,Rendimentos,Reserva (CDB),realizado
+2025-09-29,Google Ads - campanha própria,1510.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-10-01,Auditoria de SEO - Escola Horizonte,2050.00,entrada,Consultorias,Conta Corrente,realizado
+2025-10-02,Projeto Campanha de lançamento - Gráfica Rápida (entrada 50%),7450.00,entrada,Projetos,Conta Corrente,realizado
+2025-10-03,Freelancer Dev front-end - João V.,1100.00,saida,Freelancers,Conta Corrente,realizado
+2025-10-03,Transporte / Uber,101.59,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-10-06,Projeto Landing page - DeltaTech Soluções,9050.00,entrada,Projetos,Conta Corrente,realizado
+2025-10-06,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2025-10-06,Retainer mensal - Jardim Sabor Restaurante,3800.00,entrada,Retainers,Conta Corrente,realizado
+2025-10-06,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-10-06,Manutenção e limpeza,164.58,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-10-06,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-10-06,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-10-06,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-10-06,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-10-06,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-10-06,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-10-06,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-10-06,Salário - Henrique Dias (Desenvolvedor Web),5600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-10-06,Tarifas bancárias,44.30,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-10-07,Retainer mensal - Imobiliária Central,6900.00,entrada,Retainers,Conta Corrente,realizado
+2025-10-07,Freelancer Ilustrador - Rafael T.,2250.00,saida,Freelancers,Conta Corrente,realizado
+2025-10-08,Assinatura Adobe Creative Cloud,1866.65,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-10-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-10-09,Retainer mensal - Escola Horizonte,4100.00,entrada,Retainers,Conta Corrente,realizado
+2025-10-09,Freelancer Fotógrafo - Paula R.,1150.00,saida,Freelancers,Conta Corrente,realizado
+2025-10-10,Retainer mensal - Kappa Engenharia,9200.00,entrada,Retainers,Conta Corrente,realizado
+2025-10-10,Almoço com cliente,193.78,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-10-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-10-10,Café e copa,149.80,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-10-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-10-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2025-10-10,Meta Ads - campanha própria,960.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-10-13,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2025-10-13,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2025-10-13,Retainer mensal - Hotel Brisa Mar,10000.00,entrada,Retainers,Conta Corrente,realizado
+2025-10-13,Almoço com cliente,110.73,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-10-13,Assinatura Notion,183.45,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-10-13,Assinatura Slack,306.62,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-10-13,Energia elétrica,550.53,saida,Contas Fixas,Conta Corrente,realizado
+2025-10-13,Google Ads - campanha própria,1380.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-10-14,Retainer mensal - Farmácia Popular Norte,3600.00,entrada,Retainers,Conta Corrente,realizado
+2025-10-15,Projeto Landing page - Construtora Pilar (entrega 50%),6250.00,entrada,Projetos,Conta Corrente,realizado
+2025-10-15,Retainer mensal - Loja Nova Era,4500.00,entrada,Retainers,Conta Corrente,realizado
+2025-10-15,Assinatura Figma,509.09,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-10-15,Freelancer Motion designer - Rafael T.,900.00,saida,Freelancers,Conta Corrente,realizado
+2025-10-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-10-15,Tarifas bancárias,92.82,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-10-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-10-16,Google Ads - campanha própria,1160.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-10-16,Google Ads - campanha própria,410.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-10-17,Google Ads - campanha própria,1340.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-10-17,Tarifas bancárias,50.65,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-10-20,Mentoria de redes sociais - Construtora Pilar,1350.00,entrada,Consultorias,Conta Corrente,realizado
+2025-10-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-10-20,Assinatura Semrush,687.58,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-10-20,FGTS e INSS patronal,4380.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2025-10-20,Simples Nacional (DAS),9365.86,saida,Impostos,Conta Corrente,realizado
+2025-10-20,Tarifas bancárias,28.06,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-10-20,Transporte / Uber,43.35,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-10-21,Correios e entregas,43.05,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-10-22,Projeto Vídeo institucional - Studio Pilates Corpo (entrada 50%),6200.00,entrada,Projetos,Conta Corrente,realizado
+2025-10-22,Assinatura Zoom,213.41,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-10-23,Café e copa,223.73,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-10-23,Correios e entregas,54.90,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-10-23,Material de escritório,356.09,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-10-23,Transporte / Uber,80.99,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-10-23,Transporte / Uber,113.04,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-10-27,Assinatura Hospedagem e Cloud,379.03,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-10-27,Correios e entregas,77.39,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-10-27,Freelancer Redator - Thiago P.,1450.00,saida,Freelancers,Conta Corrente,realizado
+2025-10-28,Projeto Vídeo institucional - Auto Center Veloz,9900.00,entrada,Projetos,Conta Corrente,realizado
+2025-10-28,Rendimento CDB reserva,378.85,entrada,Rendimentos,Reserva (CDB),realizado
+2025-10-28,Transporte / Uber,68.87,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-10-29,Projeto Campanha de lançamento - Kappa Engenharia (entrega 50%),6150.00,entrada,Projetos,Conta Corrente,realizado
+2025-10-29,Projeto Identidade visual - Jardim Sabor Restaurante (entrega 50%),4250.00,entrada,Projetos,Conta Corrente,realizado
+2025-11-03,Mentoria de redes sociais - Kappa Engenharia,2350.00,entrada,Consultorias,Conta Corrente,realizado
+2025-11-03,Projeto Campanha de lançamento - Gráfica Rápida (entrega 50%),7450.00,entrada,Projetos,Conta Corrente,realizado
+2025-11-03,Freelancer Redator - Marina S.,1400.00,saida,Freelancers,Conta Corrente,realizado
+2025-11-03,LinkedIn Ads - campanha própria,1820.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-11-04,Freelancer Fotógrafo - Lucas M.,2900.00,saida,Freelancers,Conta Corrente,realizado
+2025-11-05,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2025-11-05,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-11-05,Freelancer Fotógrafo - Thiago P.,2500.00,saida,Freelancers,Conta Corrente,realizado
+2025-11-05,Meta Ads - campanha própria,1310.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-11-05,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-11-05,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-11-05,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-11-05,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-11-05,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-11-05,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-11-05,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-11-05,Salário - Henrique Dias (Desenvolvedor Web),5600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-11-06,Retainer mensal - Jardim Sabor Restaurante,3800.00,entrada,Retainers,Conta Corrente,realizado
+2025-11-06,Material de escritório,334.88,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-06,Tarifas bancárias,42.63,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-11-06,Transporte / Uber,101.85,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-07,Retainer mensal - Imobiliária Central,6900.00,entrada,Retainers,Conta Corrente,realizado
+2025-11-07,Transporte / Uber,86.91,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-10,Retainer mensal - Escola Horizonte,4100.00,entrada,Retainers,Conta Corrente,realizado
+2025-11-10,Retainer mensal - Kappa Engenharia,9200.00,entrada,Retainers,Conta Corrente,realizado
+2025-11-10,Assinatura Adobe Creative Cloud,1957.68,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-11-10,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-11-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-11-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-11-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2025-11-11,Correios e entregas,57.42,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-11,Correios e entregas,85.51,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-11,Manutenção e limpeza,191.89,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-12,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2025-11-12,Retainer mensal - Hotel Brisa Mar,10000.00,entrada,Retainers,Conta Corrente,realizado
+2025-11-12,Assinatura Notion,178.52,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-11-12,Assinatura Slack,289.81,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-11-12,Energia elétrica,386.37,saida,Contas Fixas,Conta Corrente,realizado
+2025-11-13,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2025-11-13,Freelancer Videomaker - Thiago P.,2050.00,saida,Freelancers,Conta Corrente,realizado
+2025-11-13,Tarifas bancárias,56.22,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-11-14,Retainer mensal - Farmácia Popular Norte,3600.00,entrada,Retainers,Conta Corrente,realizado
+2025-11-14,Almoço com cliente,106.46,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-11-14,Almoço com cliente,96.87,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-17,Projeto Landing page - Auto Center Veloz,8250.00,entrada,Projetos,Conta Corrente,realizado
+2025-11-17,Retainer mensal - Loja Nova Era,4500.00,entrada,Retainers,Conta Corrente,realizado
+2025-11-17,Almoço com cliente,255.90,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-17,Assinatura Figma,552.89,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-11-17,Freelancer Ilustrador - Beatriz C.,2550.00,saida,Freelancers,Conta Corrente,realizado
+2025-11-17,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-11-17,LinkedIn Ads - campanha própria,620.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-11-17,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-11-18,Assinatura Semrush,691.25,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-11-19,Google Ads - campanha própria,1690.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-11-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-11-20,FGTS e INSS patronal,4380.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2025-11-20,Simples Nacional (DAS),9760.45,saida,Impostos,Conta Corrente,realizado
+2025-11-21,Projeto Landing page - Jardim Sabor Restaurante (entrada 50%),4500.00,entrada,Projetos,Conta Corrente,realizado
+2025-11-21,Projeto Vídeo institucional - Studio Pilates Corpo (entrega 50%),6200.00,entrada,Projetos,Conta Corrente,realizado
+2025-11-24,Almoço com cliente,138.63,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-11-24,Assinatura Zoom,221.65,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-11-24,Freelancer Motion designer - Rafael T.,600.00,saida,Freelancers,Conta Corrente,realizado
+2025-11-25,Almoço com cliente,162.93,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-25,Assinatura Hospedagem e Cloud,364.88,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-11-25,Correios e entregas,45.31,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-25,Freelancer Redator - Marina S.,550.00,saida,Freelancers,Conta Corrente,realizado
+2025-11-25,Google Ads - campanha própria,1360.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-11-25,Material de escritório,175.06,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-26,Auditoria de SEO - Bella Moda,600.00,entrada,Consultorias,Conta Corrente,realizado
+2025-11-26,Projeto E-commerce - Escola Horizonte,12150.00,entrada,Projetos,Conta Corrente,realizado
+2025-11-26,Almoço com cliente,100.17,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-26,Tarifas bancárias,60.93,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-11-27,Almoço com cliente,180.93,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-27,Google Ads - campanha própria,1400.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-11-28,Rendimento CDB reserva,315.04,entrada,Rendimentos,Reserva (CDB),realizado
+2025-11-28,Café e copa,331.25,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-11-28,Manutenção e limpeza,470.70,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-12-01,Freelancer Videomaker - João V.,3200.00,saida,Freelancers,Conta Corrente,realizado
+2025-12-02,Mentoria de redes sociais - Clínica Vida Plena,1000.00,entrada,Consultorias,Conta Corrente,realizado
+2025-12-05,Consultoria de marketing - Ótica Visão Clara,2100.00,entrada,Consultorias,Conta Corrente,realizado
+2025-12-05,Retainer mensal - Alfa Contabilidade,6500.00,entrada,Retainers,Conta Corrente,realizado
+2025-12-05,Aluguel sala comercial,4800.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-12-05,Manutenção e limpeza,246.14,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-12-05,Meta Ads - campanha própria,680.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-12-05,Salário - Ana Souza (Diretora Criativa),8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-05,Salário - Bruno Lima (Gestor de Tráfego),5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-05,Salário - Carla Mendes (Designer Sênior),4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-05,Salário - Diego Alves (Designer),3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-05,Salário - Elisa Rocha (Redatora),3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-05,Salário - Felipe Costa (Social Media),2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-05,Salário - Gabriela Nunes (Atendimento),3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-05,Salário - Henrique Dias (Desenvolvedor Web),5600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-08,Retainer mensal - Imobiliária Central,6900.00,entrada,Retainers,Conta Corrente,realizado
+2025-12-08,Retainer mensal - Jardim Sabor Restaurante,3800.00,entrada,Retainers,Conta Corrente,realizado
+2025-12-08,Assinatura Adobe Creative Cloud,1841.68,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-12-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-12-08,Google Ads - campanha própria,1250.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-12-08,Manutenção e limpeza,465.50,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-12-08,Meta Ads - campanha própria,1070.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-12-08,Tarifas bancárias,77.24,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-12-09,Projeto Vídeo institucional - Construtora Pilar (entrada 50%),3150.00,entrada,Projetos,Conta Corrente,realizado
+2025-12-09,Retainer mensal - Escola Horizonte,4100.00,entrada,Retainers,Conta Corrente,realizado
+2025-12-09,Material de escritório,227.08,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-12-09,Material de escritório,84.50,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-12-10,Retainer mensal - Kappa Engenharia,9200.00,entrada,Retainers,Conta Corrente,realizado
+2025-12-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-12-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2025-12-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2025-12-10,Transporte / Uber,88.83,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-12-11,Transporte / Uber,69.41,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-12-11,Transporte / Uber,96.42,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-12-12,Retainer mensal - Clínica Vida Plena,8400.00,entrada,Retainers,Conta Corrente,realizado
+2025-12-12,Retainer mensal - Hotel Brisa Mar,10000.00,entrada,Retainers,Conta Corrente,realizado
+2025-12-12,Assinatura Notion,195.67,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-12-12,Assinatura Slack,330.73,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-12-12,Correios e entregas,55.40,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-12-12,Energia elétrica,463.50,saida,Contas Fixas,Conta Corrente,realizado
+2025-12-15,Retainer mensal - Bella Moda,4800.00,entrada,Retainers,Conta Corrente,realizado
+2025-12-15,Retainer mensal - Farmácia Popular Norte,3600.00,entrada,Retainers,Conta Corrente,realizado
+2025-12-15,Retainer mensal - Loja Nova Era,4500.00,entrada,Retainers,Conta Corrente,realizado
+2025-12-15,Almoço com cliente,152.78,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-12-15,Assinatura Figma,555.73,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-12-15,Freelancer Fotógrafo - Paula R.,700.00,saida,Freelancers,Conta Corrente,realizado
+2025-12-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-12-15,Manutenção e limpeza,240.23,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-12-15,Material de escritório,121.86,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-12-15,Meta Ads - campanha própria,600.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-12-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2025-12-15,Transporte / Uber,97.25,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-12-18,Auditoria de SEO - DeltaTech Soluções,2850.00,entrada,Consultorias,Conta Corrente,realizado
+2025-12-18,Assinatura Semrush,690.58,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-12-18,Café e copa,236.70,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-12-18,Freelancer Videomaker - Marina S.,650.00,saida,Freelancers,Conta Corrente,realizado
+2025-12-18,Transporte / Uber,110.00,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-12-20,13º salário - Ana Souza,8500.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-20,13º salário - Bruno Lima,5200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-20,13º salário - Carla Mendes,4600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-20,13º salário - Diego Alves,3200.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-20,13º salário - Elisa Rocha,3600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-20,13º salário - Felipe Costa,2800.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-20,13º salário - Gabriela Nunes,3000.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-20,13º salário - Henrique Dias,5600.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2025-12-22,Projeto Landing page - Gráfica Rápida,5150.00,entrada,Projetos,Conta Corrente,realizado
+2025-12-22,Projeto Landing page - Jardim Sabor Restaurante (entrega 50%),4450.00,entrada,Projetos,Conta Corrente,realizado
+2025-12-22,Almoço com cliente,126.63,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-12-22,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-12-22,Assinatura Zoom,218.57,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-12-22,Correios e entregas,33.90,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-12-22,FGTS e INSS patronal,8760.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2025-12-22,Freelancer Dev front-end - Marina S.,2850.00,saida,Freelancers,Conta Corrente,realizado
+2025-12-22,Freelancer Ilustrador - Lucas M.,1200.00,saida,Freelancers,Conta Corrente,realizado
+2025-12-22,LinkedIn Ads - campanha própria,520.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2025-12-22,Manutenção e limpeza,308.77,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-12-22,Material de escritório,161.61,saida,Despesas Operacionais,Conta Corrente,realizado
+2025-12-22,Material de escritório,317.12,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-12-22,Simples Nacional (DAS),8807.28,saida,Impostos,Conta Corrente,realizado
+2025-12-23,Mentoria de redes sociais - Loja Nova Era,2700.00,entrada,Consultorias,Conta Corrente,realizado
+2025-12-25,Assinatura Hospedagem e Cloud,377.61,saida,Software e SaaS,Cartão Corporativo,realizado
+2025-12-26,Mentoria de redes sociais - DeltaTech Soluções,2000.00,entrada,Consultorias,Conta Corrente,realizado
+2025-12-29,Rendimento CDB reserva,407.72,entrada,Rendimentos,Reserva (CDB),realizado
+2025-12-29,Almoço com cliente,199.31,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2025-12-29,Tarifas bancárias,47.82,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-01-05,Auditoria de SEO - DeltaTech Soluções,2700.00,entrada,Consultorias,Conta Corrente,realizado
+2026-01-05,Retainer mensal - Alfa Contabilidade,6890.00,entrada,Retainers,Conta Corrente,realizado
+2026-01-05,Almoço com cliente,219.19,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-01-05,Aluguel sala comercial,5016.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-01-05,Correios e entregas,85.70,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-01-05,Salário - Ana Souza (Diretora Criativa),8925.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-01-05,Salário - Bruno Lima (Gestor de Tráfego),5460.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-01-05,Salário - Carla Mendes (Designer Sênior),4830.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-01-05,Salário - Diego Alves (Designer),3360.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-01-05,Salário - Elisa Rocha (Redatora),3780.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-01-05,Salário - Felipe Costa (Social Media),2940.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-01-05,Salário - Gabriela Nunes (Atendimento),3150.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-01-05,Salário - Henrique Dias (Desenvolvedor Web),5880.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-01-06,Projeto Site institucional - Pet Shop Amigo Fiel,5000.00,entrada,Projetos,Conta Corrente,realizado
+2026-01-06,Retainer mensal - Jardim Sabor Restaurante,4030.00,entrada,Retainers,Conta Corrente,realizado
+2026-01-06,Café e copa,284.76,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-01-07,Projeto Identidade visual - Loja Nova Era (entrada 50%),5300.00,entrada,Projetos,Conta Corrente,realizado
+2026-01-07,Retainer mensal - Imobiliária Central,7310.00,entrada,Retainers,Conta Corrente,realizado
+2026-01-07,Transporte / Uber,48.36,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-01-08,Projeto Vídeo institucional - Construtora Pilar (entrega 50%),3150.00,entrada,Projetos,Conta Corrente,realizado
+2026-01-08,Assinatura Adobe Creative Cloud,1800.01,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-01-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-01-08,Material de escritório,360.89,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-01-08,Material de escritório,95.06,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-01-09,Retainer mensal - Escola Horizonte,4350.00,entrada,Retainers,Conta Corrente,realizado
+2026-01-12,Retainer mensal - Clínica Vida Plena,8900.00,entrada,Retainers,Conta Corrente,realizado
+2026-01-12,Retainer mensal - Hotel Brisa Mar,10600.00,entrada,Retainers,Conta Corrente,realizado
+2026-01-12,Retainer mensal - Kappa Engenharia,9750.00,entrada,Retainers,Conta Corrente,realizado
+2026-01-12,Assinatura Notion,188.75,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-01-12,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-01-12,Assinatura Slack,310.23,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-01-12,Café e copa,141.04,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-01-12,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-01-12,Energia elétrica,483.19,saida,Contas Fixas,Conta Corrente,realizado
+2026-01-12,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2026-01-12,Manutenção e limpeza,216.19,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-01-13,Retainer mensal - Bella Moda,5090.00,entrada,Retainers,Conta Corrente,realizado
+2026-01-13,Almoço com cliente,125.86,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-01-13,Freelancer Videomaker - Rafael T.,3100.00,saida,Freelancers,Conta Corrente,realizado
+2026-01-14,Projeto Site institucional - Padaria Trigo Dourado,3000.00,entrada,Projetos,Conta Corrente,realizado
+2026-01-14,Retainer mensal - Farmácia Popular Norte,3820.00,entrada,Retainers,Conta Corrente,realizado
+2026-01-15,Retainer mensal - Loja Nova Era,4770.00,entrada,Retainers,Conta Corrente,realizado
+2026-01-15,Assinatura Figma,545.53,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-01-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-01-15,Manutenção e limpeza,436.25,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-01-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-01-16,Projeto Landing page - Imobiliária Central,14600.00,entrada,Projetos,Conta Corrente,realizado
+2026-01-16,Google Ads - campanha própria,640.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-01-19,Consultoria de marketing - Ótica Visão Clara,2700.00,entrada,Consultorias,Conta Corrente,realizado
+2026-01-19,Assinatura Semrush,689.73,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-01-19,Freelancer Fotógrafo - Beatriz C.,2550.00,saida,Freelancers,Conta Corrente,realizado
+2026-01-19,Google Ads - campanha própria,1650.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-01-19,Manutenção e limpeza,429.97,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-01-19,Manutenção e limpeza,188.89,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-01-19,Tarifas bancárias,40.56,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-01-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-01-20,FGTS e INSS patronal,4599.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2026-01-20,Simples Nacional (DAS),7276.66,saida,Impostos,Conta Corrente,realizado
+2026-01-21,Projeto Identidade visual - Clínica Vida Plena,9700.00,entrada,Projetos,Conta Corrente,realizado
+2026-01-21,Meta Ads - campanha própria,480.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-01-22,Assinatura Zoom,210.41,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-01-23,Google Ads - campanha própria,1330.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-01-26,Consultoria de marketing - Pet Shop Amigo Fiel,950.00,entrada,Consultorias,Conta Corrente,realizado
+2026-01-26,Assinatura Hospedagem e Cloud,365.61,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-01-27,Consultoria de marketing - Hotel Brisa Mar,3100.00,entrada,Consultorias,Conta Corrente,realizado
+2026-01-27,Projeto Vídeo institucional - Escola Horizonte,3200.00,entrada,Projetos,Conta Corrente,realizado
+2026-01-27,Almoço com cliente,233.93,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-01-28,Projeto Branding - Auto Center Veloz,19550.00,entrada,Projetos,Conta Corrente,realizado
+2026-01-28,Rendimento CDB reserva,243.50,entrada,Rendimentos,Reserva (CDB),realizado
+2026-01-28,Café e copa,289.74,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-01-28,Manutenção e limpeza,439.30,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-01-28,Tarifas bancárias,76.59,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-02-03,Almoço com cliente,112.53,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-02-04,Manutenção e limpeza,470.87,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-02-05,Retainer mensal - Alfa Contabilidade,6890.00,entrada,Retainers,Conta Corrente,realizado
+2026-02-05,Aluguel sala comercial,5016.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-02-05,Salário - Ana Souza (Diretora Criativa),8925.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-02-05,Salário - Bruno Lima (Gestor de Tráfego),5460.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-02-05,Salário - Carla Mendes (Designer Sênior),4830.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-02-05,Salário - Diego Alves (Designer),3360.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-02-05,Salário - Elisa Rocha (Redatora),3780.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-02-05,Salário - Felipe Costa (Social Media),2940.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-02-05,Salário - Gabriela Nunes (Atendimento),3150.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-02-05,Salário - Henrique Dias (Desenvolvedor Web),5880.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-02-06,Projeto Identidade visual - Loja Nova Era (entrega 50%),5250.00,entrada,Projetos,Conta Corrente,realizado
+2026-02-06,Retainer mensal - Jardim Sabor Restaurante,4030.00,entrada,Retainers,Conta Corrente,realizado
+2026-02-06,Material de escritório,64.24,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-02-09,Projeto Branding - Studio Pilates Corpo (entrada 50%),3450.00,entrada,Projetos,Conta Corrente,realizado
+2026-02-09,Retainer mensal - Escola Horizonte,4350.00,entrada,Retainers,Conta Corrente,realizado
+2026-02-09,Retainer mensal - Imobiliária Central,7310.00,entrada,Retainers,Conta Corrente,realizado
+2026-02-09,Assinatura Adobe Creative Cloud,1915.52,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-02-09,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-02-10,Retainer mensal - Kappa Engenharia,9750.00,entrada,Retainers,Conta Corrente,realizado
+2026-02-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-02-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-02-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2026-02-11,Projeto E-commerce - Auto Center Veloz,31600.00,entrada,Projetos,Conta Corrente,realizado
+2026-02-11,Google Ads - campanha própria,720.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-02-12,Mentoria de redes sociais - Gráfica Rápida,2900.00,entrada,Consultorias,Conta Corrente,realizado
+2026-02-12,Retainer mensal - Clínica Vida Plena,8900.00,entrada,Retainers,Conta Corrente,realizado
+2026-02-12,Retainer mensal - Hotel Brisa Mar,10600.00,entrada,Retainers,Conta Corrente,realizado
+2026-02-12,Assinatura Notion,180.79,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-02-12,Assinatura Slack,307.88,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-02-12,Correios e entregas,64.69,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-02-12,Energia elétrica,592.05,saida,Contas Fixas,Conta Corrente,realizado
+2026-02-12,Freelancer Dev front-end - Paula R.,3400.00,saida,Freelancers,Conta Corrente,realizado
+2026-02-12,Transporte / Uber,49.77,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-02-13,Retainer mensal - Bella Moda,5090.00,entrada,Retainers,Conta Corrente,realizado
+2026-02-13,Freelancer Videomaker - Lucas M.,2400.00,saida,Freelancers,Conta Corrente,realizado
+2026-02-13,Manutenção e limpeza,450.23,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-02-13,Tarifas bancárias,73.46,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-02-16,Consultoria de marketing - Bella Moda,1600.00,entrada,Consultorias,Conta Corrente,realizado
+2026-02-16,Retainer mensal - Farmácia Popular Norte,3820.00,entrada,Retainers,Conta Corrente,realizado
+2026-02-16,Retainer mensal - Loja Nova Era,4770.00,entrada,Retainers,Conta Corrente,realizado
+2026-02-16,Assinatura Figma,556.01,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-02-16,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-02-16,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-02-18,Assinatura Semrush,697.55,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-02-19,Almoço com cliente,146.47,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-02-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-02-20,Café e copa,190.94,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-02-20,FGTS e INSS patronal,4599.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2026-02-20,Freelancer Motion designer - Beatriz C.,2400.00,saida,Freelancers,Conta Corrente,realizado
+2026-02-20,Meta Ads - campanha própria,450.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-02-20,Simples Nacional (DAS),11789.80,saida,Impostos,Conta Corrente,realizado
+2026-02-23,Projeto Branding - Farmácia Popular Norte (entrada 50%),3200.00,entrada,Projetos,Conta Corrente,realizado
+2026-02-23,Projeto Identidade visual - Jardim Sabor Restaurante,3250.00,entrada,Projetos,Conta Corrente,realizado
+2026-02-23,Almoço com cliente,221.65,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-02-23,Assinatura Zoom,215.21,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-02-23,Google Ads - campanha própria,420.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-02-23,LinkedIn Ads - campanha própria,1370.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-02-23,Manutenção e limpeza,427.88,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-02-24,Tarifas bancárias,46.22,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-02-24,Tarifas bancárias,35.88,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-02-25,Assinatura Hospedagem e Cloud,376.80,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-02-25,Correios e entregas,41.54,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-02-25,Google Ads - campanha própria,1630.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-02-26,Freelancer Fotógrafo - Marina S.,1950.00,saida,Freelancers,Conta Corrente,realizado
+2026-02-26,Google Ads - campanha própria,1130.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-02-27,Material de escritório,331.18,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-03-02,Rendimento CDB reserva,415.19,entrada,Rendimentos,Reserva (CDB),realizado
+2026-03-02,Café e copa,232.13,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-03-02,Correios e entregas,40.29,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-03-02,Manutenção e limpeza,306.76,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-03-03,Projeto Landing page - Pet Shop Amigo Fiel,21700.00,entrada,Projetos,Conta Corrente,realizado
+2026-03-03,Correios e entregas,62.46,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-03-03,Transporte / Uber,92.58,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-03-04,Café e copa,319.19,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-03-04,Material de escritório,243.81,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-03-05,Auditoria de SEO - Clínica Vida Plena,2250.00,entrada,Consultorias,Conta Corrente,realizado
+2026-03-05,Retainer mensal - Alfa Contabilidade,6890.00,entrada,Retainers,Conta Corrente,realizado
+2026-03-05,Aluguel sala comercial,5016.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-03-05,Freelancer Ilustrador - Beatriz C.,1450.00,saida,Freelancers,Conta Corrente,realizado
+2026-03-05,Freelancer Motion designer - Lucas M.,2450.00,saida,Freelancers,Conta Corrente,realizado
+2026-03-05,Salário - Ana Souza (Diretora Criativa),8925.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-03-05,Salário - Bruno Lima (Gestor de Tráfego),5460.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-03-05,Salário - Carla Mendes (Designer Sênior),4830.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-03-05,Salário - Diego Alves (Designer),3360.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-03-05,Salário - Elisa Rocha (Redatora),3780.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-03-05,Salário - Felipe Costa (Social Media),2940.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-03-05,Salário - Gabriela Nunes (Atendimento),3150.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-03-05,Salário - Henrique Dias (Desenvolvedor Web),5880.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-03-06,Retainer mensal - Jardim Sabor Restaurante,4030.00,entrada,Retainers,Conta Corrente,realizado
+2026-03-06,Almoço com cliente,255.02,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-03-06,Tarifas bancárias,25.86,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-03-09,Mentoria de redes sociais - Jardim Sabor Restaurante,850.00,entrada,Consultorias,Conta Corrente,realizado
+2026-03-09,Retainer mensal - Escola Horizonte,4350.00,entrada,Retainers,Conta Corrente,realizado
+2026-03-09,Retainer mensal - Imobiliária Central,7310.00,entrada,Retainers,Conta Corrente,realizado
+2026-03-09,Assinatura Adobe Creative Cloud,1866.77,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-03-09,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-03-09,Freelancer Ilustrador - Lucas M.,2800.00,saida,Freelancers,Conta Corrente,realizado
+2026-03-09,LinkedIn Ads - campanha própria,2000.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-03-09,Tarifas bancárias,91.39,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-03-10,Retainer mensal - Kappa Engenharia,9750.00,entrada,Retainers,Conta Corrente,realizado
+2026-03-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-03-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-03-10,Freelancer Dev front-end - Rafael T.,900.00,saida,Freelancers,Conta Corrente,realizado
+2026-03-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2026-03-10,Meta Ads - campanha própria,1790.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-03-10,Transporte / Uber,86.18,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-03-11,Projeto Branding - Studio Pilates Corpo (entrega 50%),3450.00,entrada,Projetos,Conta Corrente,realizado
+2026-03-12,Projeto Branding - Pet Shop Amigo Fiel (entrada 50%),6600.00,entrada,Projetos,Conta Corrente,realizado
+2026-03-12,Retainer mensal - Clínica Vida Plena,8900.00,entrada,Retainers,Conta Corrente,realizado
+2026-03-12,Retainer mensal - Hotel Brisa Mar,10600.00,entrada,Retainers,Conta Corrente,realizado
+2026-03-12,Assinatura Notion,179.05,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-03-12,Assinatura Slack,310.86,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-03-12,Energia elétrica,533.97,saida,Contas Fixas,Conta Corrente,realizado
+2026-03-13,Retainer mensal - Bella Moda,5090.00,entrada,Retainers,Conta Corrente,realizado
+2026-03-16,Projeto E-commerce - Loja Nova Era,9550.00,entrada,Projetos,Conta Corrente,realizado
+2026-03-16,Retainer mensal - Farmácia Popular Norte,3820.00,entrada,Retainers,Conta Corrente,realizado
+2026-03-16,Retainer mensal - Loja Nova Era,4770.00,entrada,Retainers,Conta Corrente,realizado
+2026-03-16,Assinatura Figma,547.73,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-03-16,Freelancer Fotógrafo - Paula R.,1850.00,saida,Freelancers,Conta Corrente,realizado
+2026-03-16,Freelancer Videomaker - Paula R.,2400.00,saida,Freelancers,Conta Corrente,realizado
+2026-03-16,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-03-16,Tarifas bancárias,87.79,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-03-16,Tarifas bancárias,77.23,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-03-16,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-03-17,Material de escritório,180.74,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-03-18,Assinatura Semrush,689.99,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-03-18,Café e copa,63.08,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-03-18,Café e copa,286.95,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-03-18,Freelancer Motion designer - Rafael T.,2200.00,saida,Freelancers,Conta Corrente,realizado
+2026-03-18,LinkedIn Ads - campanha própria,770.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-03-18,Manutenção e limpeza,155.89,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-03-19,Consultoria de marketing - Kappa Engenharia,2600.00,entrada,Consultorias,Conta Corrente,realizado
+2026-03-19,Material de escritório,64.41,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-03-20,Projeto Landing page - Kappa Engenharia (entrada 50%),2400.00,entrada,Projetos,Conta Corrente,realizado
+2026-03-20,Almoço com cliente,97.23,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-03-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-03-20,FGTS e INSS patronal,4599.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2026-03-20,Freelancer Fotógrafo - Rafael T.,1500.00,saida,Freelancers,Conta Corrente,realizado
+2026-03-20,Google Ads - campanha própria,1360.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-03-20,Material de escritório,108.95,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-03-20,Simples Nacional (DAS),9924.60,saida,Impostos,Conta Corrente,realizado
+2026-03-23,Mentoria de redes sociais - Hotel Brisa Mar,700.00,entrada,Consultorias,Conta Corrente,realizado
+2026-03-23,Projeto Branding - Escola Horizonte,6650.00,entrada,Projetos,Conta Corrente,realizado
+2026-03-23,Assinatura Zoom,220.26,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-03-23,Café e copa,122.84,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-03-25,Projeto Branding - Farmácia Popular Norte (entrega 50%),3250.00,entrada,Projetos,Conta Corrente,realizado
+2026-03-25,Assinatura Hospedagem e Cloud,390.95,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-03-25,Manutenção e limpeza,249.09,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-03-26,Almoço com cliente,93.69,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-03-30,Mentoria de redes sociais - DeltaTech Soluções,3050.00,entrada,Consultorias,Conta Corrente,realizado
+2026-03-30,Projeto Identidade visual - Alfa Contabilidade (entrada 50%),2200.00,entrada,Projetos,Conta Corrente,realizado
+2026-03-30,Rendimento CDB reserva,258.30,entrada,Rendimentos,Reserva (CDB),realizado
+2026-03-30,Google Ads - campanha própria,900.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-04-01,Material de escritório,157.24,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-04-01,Material de escritório,326.50,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-04-02,Google Ads - campanha própria,1020.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-04-02,Manutenção e limpeza,330.51,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-04-03,Mentoria de redes sociais - Pet Shop Amigo Fiel,2350.00,entrada,Consultorias,Conta Corrente,realizado
+2026-04-03,Almoço com cliente,248.12,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-04-06,Retainer mensal - Alfa Contabilidade,6890.00,entrada,Retainers,Conta Corrente,realizado
+2026-04-06,Retainer mensal - Jardim Sabor Restaurante,4030.00,entrada,Retainers,Conta Corrente,realizado
+2026-04-06,Aluguel sala comercial,5016.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-04-06,Café e copa,336.54,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-04-06,Café e copa,110.77,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-04-06,Freelancer Fotógrafo - Marina S.,550.00,saida,Freelancers,Conta Corrente,realizado
+2026-04-06,Meta Ads - campanha própria,800.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-04-06,Salário - Ana Souza (Diretora Criativa),8925.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-04-06,Salário - Bruno Lima (Gestor de Tráfego),5460.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-04-06,Salário - Carla Mendes (Designer Sênior),4830.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-04-06,Salário - Diego Alves (Designer),3360.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-04-06,Salário - Elisa Rocha (Redatora),3780.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-04-06,Salário - Felipe Costa (Social Media),2940.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-04-06,Salário - Gabriela Nunes (Atendimento),3150.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-04-06,Salário - Henrique Dias (Desenvolvedor Web),5880.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-04-07,Retainer mensal - Imobiliária Central,7310.00,entrada,Retainers,Conta Corrente,realizado
+2026-04-08,Assinatura Adobe Creative Cloud,1789.28,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-04-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-04-09,Mentoria de redes sociais - Construtora Pilar,1850.00,entrada,Consultorias,Conta Corrente,realizado
+2026-04-09,Retainer mensal - Escola Horizonte,4350.00,entrada,Retainers,Conta Corrente,realizado
+2026-04-09,Correios e entregas,47.43,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-04-09,Freelancer Dev front-end - Thiago P.,2450.00,saida,Freelancers,Conta Corrente,realizado
+2026-04-10,Retainer mensal - Kappa Engenharia,9750.00,entrada,Retainers,Conta Corrente,realizado
+2026-04-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-04-10,Café e copa,333.85,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-04-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-04-10,Freelancer Fotógrafo - Paula R.,1700.00,saida,Freelancers,Conta Corrente,realizado
+2026-04-10,Google Ads - campanha própria,1080.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-04-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2026-04-13,Projeto Branding - Pet Shop Amigo Fiel (entrega 50%),6650.00,entrada,Projetos,Conta Corrente,realizado
+2026-04-13,Projeto Site institucional - Pet Shop Amigo Fiel (entrada 50%),6350.00,entrada,Projetos,Conta Corrente,realizado
+2026-04-13,Retainer mensal - Bella Moda,5090.00,entrada,Retainers,Conta Corrente,realizado
+2026-04-13,Retainer mensal - Clínica Vida Plena,8900.00,entrada,Retainers,Conta Corrente,realizado
+2026-04-13,Retainer mensal - Hotel Brisa Mar,10600.00,entrada,Retainers,Conta Corrente,realizado
+2026-04-13,Almoço com cliente,190.90,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-04-13,Assinatura Notion,191.23,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-04-13,Assinatura Slack,303.92,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-04-13,Energia elétrica,448.43,saida,Contas Fixas,Conta Corrente,realizado
+2026-04-13,Manutenção e limpeza,408.33,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-04-13,Material de escritório,330.86,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-04-13,Tarifas bancárias,59.80,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-04-14,Retainer mensal - Farmácia Popular Norte,3820.00,entrada,Retainers,Conta Corrente,realizado
+2026-04-14,Transporte / Uber,29.91,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-04-15,Projeto Landing page - Studio Pilates Corpo (entrada 50%),2650.00,entrada,Projetos,Conta Corrente,realizado
+2026-04-15,Retainer mensal - Loja Nova Era,4770.00,entrada,Retainers,Conta Corrente,realizado
+2026-04-15,Assinatura Figma,523.40,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-04-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-04-15,Manutenção e limpeza,235.42,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-04-15,Tarifas bancárias,84.46,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-04-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-04-20,Auditoria de SEO - Bella Moda,1000.00,entrada,Consultorias,Conta Corrente,realizado
+2026-04-20,Projeto Landing page - Kappa Engenharia (entrega 50%),2350.00,entrada,Projetos,Conta Corrente,realizado
+2026-04-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-04-20,Assinatura Semrush,708.80,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-04-20,Café e copa,334.68,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-04-20,FGTS e INSS patronal,4599.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2026-04-20,Simples Nacional (DAS),11171.85,saida,Impostos,Conta Corrente,realizado
+2026-04-21,Projeto Vídeo institucional - Loja Nova Era,3000.00,entrada,Projetos,Conta Corrente,realizado
+2026-04-22,Assinatura Zoom,212.06,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-04-22,Material de escritório,307.77,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-04-27,Mentoria de redes sociais - Studio Pilates Corpo,1250.00,entrada,Consultorias,Conta Corrente,realizado
+2026-04-27,Projeto Landing page - Studio Pilates Corpo,4400.00,entrada,Projetos,Conta Corrente,realizado
+2026-04-27,Assinatura Hospedagem e Cloud,376.74,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-04-27,Google Ads - campanha própria,610.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-04-27,Manutenção e limpeza,348.45,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-04-27,Manutenção e limpeza,316.34,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-04-28,Rendimento CDB reserva,360.90,entrada,Rendimentos,Reserva (CDB),realizado
+2026-04-28,Tarifas bancárias,33.99,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-04-29,Projeto Identidade visual - Alfa Contabilidade (entrega 50%),2150.00,entrada,Projetos,Conta Corrente,realizado
+2026-05-01,Manutenção e limpeza,469.31,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-05-04,Freelancer Redator - Thiago P.,2800.00,saida,Freelancers,Conta Corrente,realizado
+2026-05-04,Google Ads - campanha própria,780.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-05-05,Mentoria de redes sociais - Escola Horizonte,2450.00,entrada,Consultorias,Conta Corrente,realizado
+2026-05-05,Retainer mensal - Alfa Contabilidade,6890.00,entrada,Retainers,Conta Corrente,realizado
+2026-05-05,Aluguel sala comercial,5016.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-05-05,Freelancer Fotógrafo - João V.,2800.00,saida,Freelancers,Conta Corrente,realizado
+2026-05-05,Manutenção e limpeza,323.73,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-05-05,Manutenção e limpeza,188.01,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-05-05,Salário - Ana Souza (Diretora Criativa),8925.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-05-05,Salário - Bruno Lima (Gestor de Tráfego),5460.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-05-05,Salário - Carla Mendes (Designer Sênior),4830.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-05-05,Salário - Diego Alves (Designer),3360.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-05-05,Salário - Elisa Rocha (Redatora),3780.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-05-05,Salário - Felipe Costa (Social Media),2940.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-05-05,Salário - Gabriela Nunes (Atendimento),3150.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-05-05,Salário - Henrique Dias (Desenvolvedor Web),5880.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-05-06,Retainer mensal - Jardim Sabor Restaurante,4030.00,entrada,Retainers,Conta Corrente,realizado
+2026-05-07,Retainer mensal - Imobiliária Central,7310.00,entrada,Retainers,Conta Corrente,realizado
+2026-05-07,Almoço com cliente,189.31,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-05-08,Almoço com cliente,144.96,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-05-08,Assinatura Adobe Creative Cloud,1905.47,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-05-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-05-08,Google Ads - campanha própria,550.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-05-08,Google Ads - campanha própria,940.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-05-11,Retainer mensal - Escola Horizonte,4350.00,entrada,Retainers,Conta Corrente,realizado
+2026-05-11,Retainer mensal - Kappa Engenharia,9750.00,entrada,Retainers,Conta Corrente,realizado
+2026-05-11,Almoço com cliente,172.00,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-05-11,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-05-11,Café e copa,288.45,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-05-11,Café e copa,322.37,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-05-11,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-05-11,Freelancer Videomaker - Marina S.,1350.00,saida,Freelancers,Conta Corrente,realizado
+2026-05-11,Google Ads - campanha própria,670.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-05-11,Google Ads - campanha própria,530.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-05-11,Google Ads - campanha própria,680.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-05-11,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2026-05-11,Material de escritório,190.50,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-05-11,Tarifas bancárias,74.08,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-05-12,Retainer mensal - Clínica Vida Plena,8900.00,entrada,Retainers,Conta Corrente,realizado
+2026-05-12,Retainer mensal - Hotel Brisa Mar,10600.00,entrada,Retainers,Conta Corrente,realizado
+2026-05-12,Assinatura Notion,188.24,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-05-12,Assinatura Slack,313.53,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-05-12,Energia elétrica,461.97,saida,Contas Fixas,Conta Corrente,realizado
+2026-05-12,Freelancer Motion designer - João V.,650.00,saida,Freelancers,Conta Corrente,realizado
+2026-05-13,Projeto Site institucional - Pet Shop Amigo Fiel (entrega 50%),6350.00,entrada,Projetos,Conta Corrente,realizado
+2026-05-13,Retainer mensal - Bella Moda,5090.00,entrada,Retainers,Conta Corrente,realizado
+2026-05-14,Retainer mensal - Farmácia Popular Norte,3820.00,entrada,Retainers,Conta Corrente,realizado
+2026-05-14,Freelancer Motion designer - João V.,3500.00,saida,Freelancers,Conta Corrente,realizado
+2026-05-14,Transporte / Uber,72.75,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-05-14,Transporte / Uber,49.39,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-05-15,Projeto Landing page - Studio Pilates Corpo (entrega 50%),2650.00,entrada,Projetos,Conta Corrente,realizado
+2026-05-15,Retainer mensal - Loja Nova Era,4770.00,entrada,Retainers,Conta Corrente,realizado
+2026-05-15,Assinatura Figma,537.20,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-05-15,Correios e entregas,38.10,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-05-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-05-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-05-18,Projeto Identidade visual - Hotel Brisa Mar (entrada 50%),6500.00,entrada,Projetos,Conta Corrente,realizado
+2026-05-18,Projeto Site institucional - Gráfica Rápida,11200.00,entrada,Projetos,Conta Corrente,realizado
+2026-05-18,Assinatura Semrush,709.97,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-05-19,Projeto Branding - Farmácia Popular Norte,5600.00,entrada,Projetos,Conta Corrente,realizado
+2026-05-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-05-20,FGTS e INSS patronal,4599.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2026-05-20,Manutenção e limpeza,479.92,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-05-20,Simples Nacional (DAS),8489.03,saida,Impostos,Conta Corrente,realizado
+2026-05-22,Assinatura Zoom,219.79,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-05-22,Freelancer Motion designer - Beatriz C.,800.00,saida,Freelancers,Conta Corrente,realizado
+2026-05-22,Material de escritório,232.37,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-05-22,Tarifas bancárias,57.69,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-05-22,Tarifas bancárias,26.58,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-05-25,Consultoria de marketing - Imobiliária Central,3050.00,entrada,Consultorias,Conta Corrente,realizado
+2026-05-25,Assinatura Hospedagem e Cloud,386.05,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-05-25,Freelancer Fotógrafo - Thiago P.,1450.00,saida,Freelancers,Conta Corrente,realizado
+2026-05-25,Freelancer Motion designer - Marina S.,2300.00,saida,Freelancers,Conta Corrente,realizado
+2026-05-25,Material de escritório,339.00,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-05-25,Transporte / Uber,65.47,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-05-26,Tarifas bancárias,89.72,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-05-28,Rendimento CDB reserva,418.27,entrada,Rendimentos,Reserva (CDB),realizado
+2026-06-02,Auditoria de SEO - Construtora Pilar,1550.00,entrada,Consultorias,Conta Corrente,realizado
+2026-06-02,Tarifas bancárias,50.25,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-06-03,Manutenção e limpeza,475.39,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-06-05,Retainer mensal - Alfa Contabilidade,6890.00,entrada,Retainers,Conta Corrente,realizado
+2026-06-05,Aluguel sala comercial,5016.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-06-05,Salário - Ana Souza (Diretora Criativa),8925.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-06-05,Salário - Bruno Lima (Gestor de Tráfego),5460.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-06-05,Salário - Carla Mendes (Designer Sênior),4830.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-06-05,Salário - Diego Alves (Designer),3360.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-06-05,Salário - Elisa Rocha (Redatora),3780.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-06-05,Salário - Felipe Costa (Social Media),2940.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-06-05,Salário - Gabriela Nunes (Atendimento),3150.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-06-05,Salário - Henrique Dias (Desenvolvedor Web),5880.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-06-08,Auditoria de SEO - Gráfica Rápida,2250.00,entrada,Consultorias,Conta Corrente,realizado
+2026-06-08,Projeto Identidade visual - Clínica Vida Plena (entrada 50%),5100.00,entrada,Projetos,Conta Corrente,realizado
+2026-06-08,Retainer mensal - Imobiliária Central,7310.00,entrada,Retainers,Conta Corrente,realizado
+2026-06-08,Retainer mensal - Jardim Sabor Restaurante,4030.00,entrada,Retainers,Conta Corrente,realizado
+2026-06-08,Assinatura Adobe Creative Cloud,1859.41,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-06-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-06-08,Transporte / Uber,109.36,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-06-08,Transporte / Uber,79.50,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-06-09,Retainer mensal - Escola Horizonte,4350.00,entrada,Retainers,Conta Corrente,realizado
+2026-06-09,Material de escritório,53.44,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-06-09,Material de escritório,299.79,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-06-10,Projeto Site institucional - Alfa Contabilidade (entrada 50%),4800.00,entrada,Projetos,Conta Corrente,realizado
+2026-06-10,Retainer mensal - Kappa Engenharia,9750.00,entrada,Retainers,Conta Corrente,realizado
+2026-06-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-06-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-06-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2026-06-11,Transporte / Uber,58.45,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-06-12,Projeto E-commerce - Auto Center Veloz,3250.00,entrada,Projetos,Conta Corrente,realizado
+2026-06-12,Retainer mensal - Clínica Vida Plena,8900.00,entrada,Retainers,Conta Corrente,realizado
+2026-06-12,Retainer mensal - Hotel Brisa Mar,10600.00,entrada,Retainers,Conta Corrente,realizado
+2026-06-12,Assinatura Notion,190.52,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-06-12,Assinatura Slack,308.36,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-06-12,Energia elétrica,462.89,saida,Contas Fixas,Conta Corrente,realizado
+2026-06-15,Retainer mensal - Bella Moda,5090.00,entrada,Retainers,Conta Corrente,realizado
+2026-06-15,Retainer mensal - Farmácia Popular Norte,3820.00,entrada,Retainers,Conta Corrente,realizado
+2026-06-15,Retainer mensal - Loja Nova Era,4770.00,entrada,Retainers,Conta Corrente,realizado
+2026-06-15,Assinatura Figma,549.80,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-06-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-06-15,Manutenção e limpeza,347.40,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-06-15,Manutenção e limpeza,160.76,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-06-15,Tarifas bancárias,44.35,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-06-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-06-15,Transporte / Uber,60.79,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-06-16,Freelancer Videomaker - Lucas M.,1150.00,saida,Freelancers,Conta Corrente,realizado
+2026-06-16,Meta Ads - campanha própria,1020.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-06-17,Projeto Identidade visual - Hotel Brisa Mar (entrega 50%),6450.00,entrada,Projetos,Conta Corrente,realizado
+2026-06-17,Projeto Vídeo institucional - Imobiliária Central,11250.00,entrada,Projetos,Conta Corrente,realizado
+2026-06-18,Assinatura Semrush,712.37,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-06-19,Consultoria de marketing - Jardim Sabor Restaurante,1100.00,entrada,Consultorias,Conta Corrente,realizado
+2026-06-19,Compra de Microfone e áudio,6780.00,saida,Equipamentos e Estrutura,Cartão Corporativo,realizado
+2026-06-22,Almoço com cliente,90.83,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-06-22,Almoço com cliente,152.83,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-06-22,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-06-22,Assinatura Zoom,218.06,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-06-22,Correios e entregas,40.46,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-06-22,FGTS e INSS patronal,4599.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2026-06-22,Freelancer Motion designer - João V.,1750.00,saida,Freelancers,Conta Corrente,realizado
+2026-06-22,Google Ads - campanha própria,1080.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-06-22,Meta Ads - campanha própria,1580.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-06-22,Simples Nacional (DAS),8816.90,saida,Impostos,Conta Corrente,realizado
+2026-06-22,Tarifas bancárias,91.17,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-06-22,Transporte / Uber,71.17,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-06-23,Google Ads - campanha própria,980.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-06-24,Transporte / Uber,65.70,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-06-25,Assinatura Hospedagem e Cloud,374.80,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-06-26,Correios e entregas,25.51,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-06-26,Meta Ads - campanha própria,1420.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-06-29,Rendimento CDB reserva,273.16,entrada,Rendimentos,Reserva (CDB),realizado
+2026-06-29,Google Ads - campanha própria,1160.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-06-29,Material de escritório,247.58,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-07-01,Tarifas bancárias,60.46,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-07-02,Projeto Site institucional - Farmácia Popular Norte,35000.00,entrada,Projetos,Conta Corrente,realizado
+2026-07-02,Google Ads - campanha própria,1070.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-07-03,Meta Ads - campanha própria,1260.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-07-03,Tarifas bancárias,77.40,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-07-03,Tarifas bancárias,71.89,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-07-06,Retainer mensal - Alfa Contabilidade,6890.00,entrada,Retainers,Conta Corrente,realizado
+2026-07-06,Retainer mensal - Jardim Sabor Restaurante,4030.00,entrada,Retainers,Conta Corrente,realizado
+2026-07-06,Almoço com cliente,133.79,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-07-06,Aluguel sala comercial,5016.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-07-06,Correios e entregas,61.13,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-07-06,Material de escritório,286.74,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-07-06,Salário - Ana Souza (Diretora Criativa),8925.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-07-06,Salário - Bruno Lima (Gestor de Tráfego),5460.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-07-06,Salário - Carla Mendes (Designer Sênior),4830.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-07-06,Salário - Diego Alves (Designer),3360.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-07-06,Salário - Elisa Rocha (Redatora),3780.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-07-06,Salário - Felipe Costa (Social Media),2940.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-07-06,Salário - Gabriela Nunes (Atendimento),3150.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-07-06,Salário - Henrique Dias (Desenvolvedor Web),5880.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-07-06,Tarifas bancárias,61.69,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-07-06,Tarifas bancárias,56.53,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-07-06,Tarifas bancárias,52.78,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-07-07,Retainer mensal - Imobiliária Central,7310.00,entrada,Retainers,Conta Corrente,realizado
+2026-07-08,Projeto Identidade visual - Clínica Vida Plena (entrega 50%),5100.00,entrada,Projetos,Conta Corrente,realizado
+2026-07-08,Almoço com cliente,230.79,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-07-08,Assinatura Adobe Creative Cloud,1862.03,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-07-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-07-08,Google Ads - campanha própria,1540.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-07-09,Retainer mensal - Escola Horizonte,4350.00,entrada,Retainers,Conta Corrente,realizado
+2026-07-10,Projeto Site institucional - Alfa Contabilidade (entrega 50%),4850.00,entrada,Projetos,Conta Corrente,realizado
+2026-07-10,Retainer mensal - Kappa Engenharia,9750.00,entrada,Retainers,Conta Corrente,realizado
+2026-07-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-07-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-07-10,Freelancer Redator - Lucas M.,700.00,saida,Freelancers,Conta Corrente,realizado
+2026-07-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2026-07-13,Retainer mensal - Bella Moda,5090.00,entrada,Retainers,Conta Corrente,realizado
+2026-07-13,Retainer mensal - Clínica Vida Plena,8900.00,entrada,Retainers,Conta Corrente,realizado
+2026-07-13,Retainer mensal - Hotel Brisa Mar,10600.00,entrada,Retainers,Conta Corrente,realizado
+2026-07-13,Assinatura Notion,190.08,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-07-13,Assinatura Slack,328.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-07-13,Café e copa,207.74,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-07-13,Correios e entregas,31.23,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-07-13,Energia elétrica,482.30,saida,Contas Fixas,Conta Corrente,realizado
+2026-07-13,Meta Ads - campanha própria,810.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-07-13,Tarifas bancárias,29.29,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-07-14,Retainer mensal - Farmácia Popular Norte,3820.00,entrada,Retainers,Conta Corrente,realizado
+2026-07-14,Correios e entregas,76.40,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-07-14,Reforma e mobiliário do estúdio,42000.00,saida,Equipamentos e Estrutura,Conta Corrente,realizado
+2026-07-15,Retainer mensal - Loja Nova Era,4770.00,entrada,Retainers,Conta Corrente,realizado
+2026-07-15,Assinatura Figma,560.91,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-07-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-07-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-07-16,Consultoria de marketing - Construtora Pilar,1200.00,entrada,Consultorias,Conta Corrente,realizado
+2026-07-16,Freelancer Fotógrafo - Paula R.,650.00,saida,Freelancers,Conta Corrente,realizado
+2026-07-17,Freelancer Dev front-end - Marina S.,2750.00,saida,Freelancers,Conta Corrente,realizado
+2026-07-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-07-20,Assinatura Semrush,695.41,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-07-20,FGTS e INSS patronal,4599.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2026-07-20,Material de escritório,309.37,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-07-20,Simples Nacional (DAS),8630.32,saida,Impostos,Conta Corrente,realizado
+2026-07-22,Assinatura Zoom,225.45,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-07-22,Freelancer Motion designer - Rafael T.,3450.00,saida,Freelancers,Conta Corrente,realizado
+2026-07-22,Google Ads - campanha própria,860.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-07-24,Correios e entregas,60.96,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-07-24,Material de escritório,82.11,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-07-24,Material de escritório,56.69,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-07-27,Projeto Site institucional - Padaria Trigo Dourado,16450.00,entrada,Projetos,Conta Corrente,realizado
+2026-07-27,Assinatura Hospedagem e Cloud,383.18,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-07-27,Manutenção e limpeza,256.41,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-07-27,Material de escritório,356.86,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-07-27,Meta Ads - campanha própria,730.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-07-27,Transporte / Uber,64.61,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-07-28,Rendimento CDB reserva,311.59,entrada,Rendimentos,Reserva (CDB),realizado
+2026-08-03,Almoço com cliente,92.69,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-08-03,Correios e entregas,60.99,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-08-03,Freelancer Ilustrador - Paula R.,1200.00,saida,Freelancers,Conta Corrente,realizado
+2026-08-04,Tarifas bancárias,21.95,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-08-05,Retainer mensal - Alfa Contabilidade,6890.00,entrada,Retainers,Conta Corrente,realizado
+2026-08-05,Aluguel sala comercial,5016.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-08-05,Salário - Ana Souza (Diretora Criativa),8925.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-08-05,Salário - Bruno Lima (Gestor de Tráfego),5460.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-08-05,Salário - Carla Mendes (Designer Sênior),4830.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-08-05,Salário - Diego Alves (Designer),3360.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-08-05,Salário - Elisa Rocha (Redatora),3780.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-08-05,Salário - Felipe Costa (Social Media),2940.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-08-05,Salário - Gabriela Nunes (Atendimento),3150.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-08-05,Salário - Henrique Dias (Desenvolvedor Web),5880.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-08-05,Tarifas bancárias,48.30,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-08-06,Retainer mensal - Jardim Sabor Restaurante,4030.00,entrada,Retainers,Conta Corrente,realizado
+2026-08-06,Almoço com cliente,166.69,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-08-06,Meta Ads - campanha própria,400.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-08-07,Retainer mensal - Imobiliária Central,7310.00,entrada,Retainers,Conta Corrente,realizado
+2026-08-07,Correios e entregas,62.28,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-08-07,Material de escritório,197.66,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-08-07,Transporte / Uber,86.16,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-08-10,Projeto Site institucional - Kappa Engenharia,7000.00,entrada,Projetos,Conta Corrente,realizado
+2026-08-10,Retainer mensal - Escola Horizonte,4350.00,entrada,Retainers,Conta Corrente,realizado
+2026-08-10,Retainer mensal - Kappa Engenharia,9750.00,entrada,Retainers,Conta Corrente,realizado
+2026-08-10,Assinatura Adobe Creative Cloud,1794.97,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-08-10,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-08-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-08-10,Café e copa,253.98,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-08-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-08-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2026-08-10,Manutenção e limpeza,296.93,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-08-10,Tarifas bancárias,25.76,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-08-11,Projeto Site institucional - Farmácia Popular Norte (entrada 50%),4500.00,entrada,Projetos,Conta Corrente,realizado
+2026-08-11,Café e copa,233.58,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-08-11,Freelancer Redator - Marina S.,1200.00,saida,Freelancers,Conta Corrente,realizado
+2026-08-12,Projeto Vídeo institucional - Jardim Sabor Restaurante (entrada 50%),2600.00,entrada,Projetos,Conta Corrente,realizado
+2026-08-12,Retainer mensal - Clínica Vida Plena,8900.00,entrada,Retainers,Conta Corrente,realizado
+2026-08-12,Retainer mensal - Hotel Brisa Mar,10600.00,entrada,Retainers,Conta Corrente,realizado
+2026-08-12,Assinatura Notion,191.58,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-08-12,Assinatura Slack,300.86,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-08-12,Compra de Tablet gráfico,4260.00,saida,Equipamentos e Estrutura,Cartão Corporativo,realizado
+2026-08-12,Energia elétrica,406.60,saida,Contas Fixas,Conta Corrente,realizado
+2026-08-13,Retainer mensal - Bella Moda,5090.00,entrada,Retainers,Conta Corrente,realizado
+2026-08-13,Correios e entregas,83.94,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-08-14,Retainer mensal - Farmácia Popular Norte,3820.00,entrada,Retainers,Conta Corrente,realizado
+2026-08-14,Café e copa,87.99,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-08-17,Retainer mensal - Loja Nova Era,4770.00,entrada,Retainers,Conta Corrente,realizado
+2026-08-17,Assinatura Figma,556.13,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-08-17,Café e copa,129.95,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-08-17,Freelancer Motion designer - João V.,1150.00,saida,Freelancers,Conta Corrente,realizado
+2026-08-17,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-08-17,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-08-18,Assinatura Semrush,687.31,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-08-18,Manutenção e limpeza,377.86,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-08-18,Meta Ads - campanha própria,1380.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-08-18,Transporte / Uber,52.93,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-08-19,LinkedIn Ads - campanha própria,1020.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-08-19,Tarifas bancárias,76.33,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-08-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-08-20,FGTS e INSS patronal,4599.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2026-08-20,Simples Nacional (DAS),10915.84,saida,Impostos,Conta Corrente,realizado
+2026-08-21,Projeto Site institucional - Imobiliária Central (entrada 50%),3650.00,entrada,Projetos,Conta Corrente,realizado
+2026-08-21,Projeto Site institucional - Kappa Engenharia,15650.00,entrada,Projetos,Conta Corrente,realizado
+2026-08-21,Projeto Vídeo institucional - Pet Shop Amigo Fiel,6000.00,entrada,Projetos,Conta Corrente,realizado
+2026-08-24,Auditoria de SEO - Alfa Contabilidade,2600.00,entrada,Consultorias,Conta Corrente,realizado
+2026-08-24,Assinatura Zoom,220.46,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-08-24,Café e copa,94.24,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-08-24,Manutenção e limpeza,317.37,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-08-24,Material de escritório,270.63,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-08-24,Meta Ads - campanha própria,1400.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-08-25,Assinatura Hospedagem e Cloud,386.51,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-08-25,Transporte / Uber,117.14,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-08-27,Projeto E-commerce - DeltaTech Soluções (entrada 50%),4200.00,entrada,Projetos,Conta Corrente,realizado
+2026-08-27,Google Ads - campanha própria,420.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-08-27,Material de escritório,254.64,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-08-28,Rendimento CDB reserva,372.65,entrada,Rendimentos,Reserva (CDB),realizado
+2026-09-01,Almoço com cliente,136.25,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-02,Freelancer Dev front-end - Thiago P.,2200.00,saida,Freelancers,Conta Corrente,realizado
+2026-09-03,Material de escritório,71.66,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-07,Retainer mensal - Alfa Contabilidade,6890.00,entrada,Retainers,Conta Corrente,realizado
+2026-09-07,Retainer mensal - Imobiliária Central,7310.00,entrada,Retainers,Conta Corrente,realizado
+2026-09-07,Retainer mensal - Jardim Sabor Restaurante,4030.00,entrada,Retainers,Conta Corrente,realizado
+2026-09-07,Aluguel sala comercial,5016.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-09-07,Freelancer Redator - Thiago P.,1900.00,saida,Freelancers,Conta Corrente,realizado
+2026-09-07,Manutenção e limpeza,318.68,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-07,Salário - Ana Souza (Diretora Criativa),8925.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-09-07,Salário - Bruno Lima (Gestor de Tráfego),5460.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-09-07,Salário - Carla Mendes (Designer Sênior),4830.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-09-07,Salário - Diego Alves (Designer),3360.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-09-07,Salário - Elisa Rocha (Redatora),3780.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-09-07,Salário - Felipe Costa (Social Media),2940.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-09-07,Salário - Gabriela Nunes (Atendimento),3150.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-09-07,Salário - Henrique Dias (Desenvolvedor Web),5880.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-09-08,Assinatura Adobe Creative Cloud,2018.88,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-09-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-09-08,Manutenção e limpeza,342.29,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-09,Retainer mensal - Escola Horizonte,4350.00,entrada,Retainers,Conta Corrente,realizado
+2026-09-09,Correios e entregas,31.93,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-09,Freelancer Dev front-end - Paula R.,1700.00,saida,Freelancers,Conta Corrente,realizado
+2026-09-09,Freelancer Fotógrafo - Beatriz C.,1850.00,saida,Freelancers,Conta Corrente,realizado
+2026-09-09,Material de escritório,173.78,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-09,Tarifas bancárias,30.46,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-09-10,Projeto Site institucional - Escola Horizonte,8000.00,entrada,Projetos,Conta Corrente,realizado
+2026-09-10,Projeto Site institucional - Farmácia Popular Norte (entrega 50%),4500.00,entrada,Projetos,Conta Corrente,realizado
+2026-09-10,Retainer mensal - Kappa Engenharia,9750.00,entrada,Retainers,Conta Corrente,realizado
+2026-09-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-09-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-09-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2026-09-11,Projeto Vídeo institucional - Jardim Sabor Restaurante (entrega 50%),2600.00,entrada,Projetos,Conta Corrente,realizado
+2026-09-11,Material de escritório,337.75,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-14,Consultoria de marketing - Ótica Visão Clara,2050.00,entrada,Consultorias,Conta Corrente,realizado
+2026-09-14,Projeto E-commerce - Ótica Visão Clara,11050.00,entrada,Projetos,Conta Corrente,realizado
+2026-09-14,Projeto Landing page - Hotel Brisa Mar (entrada 50%),4150.00,entrada,Projetos,Conta Corrente,realizado
+2026-09-14,Retainer mensal - Bella Moda,5090.00,entrada,Retainers,Conta Corrente,realizado
+2026-09-14,Retainer mensal - Clínica Vida Plena,8900.00,entrada,Retainers,Conta Corrente,realizado
+2026-09-14,Retainer mensal - Farmácia Popular Norte,3820.00,entrada,Retainers,Conta Corrente,realizado
+2026-09-14,Retainer mensal - Hotel Brisa Mar,10600.00,entrada,Retainers,Conta Corrente,realizado
+2026-09-14,Assinatura Notion,198.40,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-09-14,Assinatura Slack,315.95,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-09-14,Energia elétrica,449.25,saida,Contas Fixas,Conta Corrente,realizado
+2026-09-14,Freelancer Ilustrador - João V.,1250.00,saida,Freelancers,Conta Corrente,realizado
+2026-09-14,Freelancer Videomaker - Paula R.,1900.00,saida,Freelancers,Conta Corrente,realizado
+2026-09-14,Google Ads - campanha própria,1550.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-09-14,Manutenção e limpeza,394.47,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-14,Material de escritório,229.21,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-14,Transporte / Uber,40.76,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-15,Retainer mensal - Loja Nova Era,4770.00,entrada,Retainers,Conta Corrente,realizado
+2026-09-15,Assinatura Figma,542.96,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-09-15,Correios e entregas,73.54,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-09-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-09-16,Auditoria de SEO - Gráfica Rápida,2950.00,entrada,Consultorias,Conta Corrente,realizado
+2026-09-16,Café e copa,191.15,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-16,Freelancer Ilustrador - Rafael T.,800.00,saida,Freelancers,Conta Corrente,realizado
+2026-09-16,Freelancer Redator - Beatriz C.,3200.00,saida,Freelancers,Conta Corrente,realizado
+2026-09-17,Consultoria de marketing - Gráfica Rápida,2100.00,entrada,Consultorias,Conta Corrente,realizado
+2026-09-18,Assinatura Semrush,688.48,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-09-21,Projeto Site institucional - Imobiliária Central (entrega 50%),3650.00,entrada,Projetos,Conta Corrente,realizado
+2026-09-21,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-09-21,FGTS e INSS patronal,4599.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2026-09-21,Google Ads - campanha própria,1460.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-09-21,Meta Ads - campanha própria,1610.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-09-21,Simples Nacional (DAS),9527.03,saida,Impostos,Conta Corrente,realizado
+2026-09-21,Tarifas bancárias,49.09,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-09-22,Assinatura Zoom,222.52,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-09-22,Material de escritório,121.19,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-09-23,Projeto Campanha de lançamento - Bella Moda,25850.00,entrada,Projetos,Conta Corrente,realizado
+2026-09-23,Freelancer Videomaker - Marina S.,2750.00,saida,Freelancers,Conta Corrente,realizado
+2026-09-23,Material de escritório,124.07,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-23,Tarifas bancárias,22.41,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-09-23,Transporte / Uber,75.31,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-24,Google Ads - campanha própria,1420.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-09-25,Mentoria de redes sociais - Auto Center Veloz,3100.00,entrada,Consultorias,Conta Corrente,realizado
+2026-09-25,Assinatura Hospedagem e Cloud,370.70,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-09-28,Projeto Branding - Clínica Vida Plena,3500.00,entrada,Projetos,Conta Corrente,realizado
+2026-09-28,Projeto E-commerce - DeltaTech Soluções (entrega 50%),4200.00,entrada,Projetos,Conta Corrente,realizado
+2026-09-28,Rendimento CDB reserva,262.22,entrada,Rendimentos,Reserva (CDB),realizado
+2026-09-28,Almoço com cliente,150.40,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-28,Almoço com cliente,140.79,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-09-28,Manutenção e limpeza,377.29,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-09-28,Material de escritório,211.08,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-10-01,Consultoria de marketing - Kappa Engenharia,3050.00,entrada,Consultorias,Conta Corrente,realizado
+2026-10-01,Almoço com cliente,132.42,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-10-02,Freelancer Ilustrador - Rafael T.,600.00,saida,Freelancers,Conta Corrente,realizado
+2026-10-05,Projeto Branding - Alfa Contabilidade,4200.00,entrada,Projetos,Conta Corrente,realizado
+2026-10-05,Retainer mensal - Alfa Contabilidade,6890.00,entrada,Retainers,Conta Corrente,realizado
+2026-10-05,Aluguel sala comercial,5016.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-10-05,Salário - Ana Souza (Diretora Criativa),8925.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-10-05,Salário - Bruno Lima (Gestor de Tráfego),5460.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-10-05,Salário - Carla Mendes (Designer Sênior),4830.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-10-05,Salário - Diego Alves (Designer),3360.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-10-05,Salário - Elisa Rocha (Redatora),3780.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-10-05,Salário - Felipe Costa (Social Media),2940.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-10-05,Salário - Gabriela Nunes (Atendimento),3150.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-10-05,Salário - Henrique Dias (Desenvolvedor Web),5880.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-10-06,Retainer mensal - Jardim Sabor Restaurante,4030.00,entrada,Retainers,Conta Corrente,realizado
+2026-10-06,Freelancer Motion designer - Lucas M.,2600.00,saida,Freelancers,Conta Corrente,realizado
+2026-10-06,Freelancer Redator - Marina S.,1000.00,saida,Freelancers,Conta Corrente,realizado
+2026-10-06,Material de escritório,187.22,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-10-07,Retainer mensal - Imobiliária Central,7310.00,entrada,Retainers,Conta Corrente,realizado
+2026-10-07,Meta Ads - campanha própria,1180.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-10-07,Transporte / Uber,84.04,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-10-08,Assinatura Adobe Creative Cloud,1825.35,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-10-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-10-08,Manutenção e limpeza,368.09,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-10-09,Retainer mensal - Escola Horizonte,4350.00,entrada,Retainers,Conta Corrente,realizado
+2026-10-09,Transporte / Uber,55.48,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-10-12,Retainer mensal - Clínica Vida Plena,8900.00,entrada,Retainers,Conta Corrente,realizado
+2026-10-12,Retainer mensal - Hotel Brisa Mar,10600.00,entrada,Retainers,Conta Corrente,realizado
+2026-10-12,Retainer mensal - Kappa Engenharia,9750.00,entrada,Retainers,Conta Corrente,realizado
+2026-10-12,Assinatura Notion,190.39,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-10-12,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-10-12,Assinatura Slack,308.68,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-10-12,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-10-12,Energia elétrica,560.98,saida,Contas Fixas,Conta Corrente,realizado
+2026-10-12,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2026-10-13,Mentoria de redes sociais - Bella Moda,2350.00,entrada,Consultorias,Conta Corrente,realizado
+2026-10-13,Retainer mensal - Bella Moda,5090.00,entrada,Retainers,Conta Corrente,realizado
+2026-10-13,Freelancer Redator - Paula R.,3250.00,saida,Freelancers,Conta Corrente,realizado
+2026-10-14,Projeto Branding - DeltaTech Soluções (entrada 50%),3700.00,entrada,Projetos,Conta Corrente,realizado
+2026-10-14,Projeto Landing page - Hotel Brisa Mar (entrega 50%),4150.00,entrada,Projetos,Conta Corrente,realizado
+2026-10-14,Retainer mensal - Farmácia Popular Norte,3820.00,entrada,Retainers,Conta Corrente,realizado
+2026-10-14,Correios e entregas,46.02,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-10-15,Retainer mensal - Loja Nova Era,4770.00,entrada,Retainers,Conta Corrente,realizado
+2026-10-15,Assinatura Figma,541.86,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-10-15,Freelancer Fotógrafo - Beatriz C.,2300.00,saida,Freelancers,Conta Corrente,realizado
+2026-10-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-10-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-10-15,Transporte / Uber,64.41,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-10-19,Assinatura Semrush,693.35,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-10-19,Freelancer Dev front-end - Rafael T.,650.00,saida,Freelancers,Conta Corrente,realizado
+2026-10-19,Freelancer Motion designer - Beatriz C.,850.00,saida,Freelancers,Conta Corrente,realizado
+2026-10-19,Freelancer Redator - Paula R.,2700.00,saida,Freelancers,Conta Corrente,realizado
+2026-10-19,Google Ads - campanha própria,720.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-10-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-10-20,FGTS e INSS patronal,4599.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2026-10-20,LinkedIn Ads - campanha própria,960.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-10-20,Meta Ads - campanha própria,1470.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-10-20,Simples Nacional (DAS),12195.14,saida,Impostos,Conta Corrente,realizado
+2026-10-21,Material de escritório,169.28,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-10-22,Assinatura Zoom,226.86,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-10-22,Café e copa,240.09,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-10-22,Manutenção e limpeza,219.11,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-10-23,Auditoria de SEO - Alfa Contabilidade,1000.00,entrada,Consultorias,Conta Corrente,realizado
+2026-10-23,Consultoria de marketing - Pet Shop Amigo Fiel,2900.00,entrada,Consultorias,Conta Corrente,realizado
+2026-10-23,Projeto Identidade visual - Bella Moda,18350.00,entrada,Projetos,Conta Corrente,realizado
+2026-10-26,Almoço com cliente,184.68,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-10-26,Assinatura Hospedagem e Cloud,367.62,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-10-26,Café e copa,266.18,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-10-26,Manutenção e limpeza,302.72,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-10-26,Material de escritório,61.83,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-10-27,Freelancer Dev front-end - João V.,3450.00,saida,Freelancers,Conta Corrente,realizado
+2026-10-27,Tarifas bancárias,76.08,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-10-28,Rendimento CDB reserva,191.73,entrada,Rendimentos,Reserva (CDB),realizado
+2026-10-28,Café e copa,207.08,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-11-02,Freelancer Motion designer - Thiago P.,2250.00,saida,Freelancers,Conta Corrente,realizado
+2026-11-02,Meta Ads - campanha própria,1580.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-11-05,Retainer mensal - Alfa Contabilidade,6890.00,entrada,Retainers,Conta Corrente,realizado
+2026-11-05,Aluguel sala comercial,5016.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-11-05,Google Ads - campanha própria,1490.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-11-05,Salário - Ana Souza (Diretora Criativa),8925.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-11-05,Salário - Bruno Lima (Gestor de Tráfego),5460.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-11-05,Salário - Carla Mendes (Designer Sênior),4830.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-11-05,Salário - Diego Alves (Designer),3360.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-11-05,Salário - Elisa Rocha (Redatora),3780.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-11-05,Salário - Felipe Costa (Social Media),2940.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-11-05,Salário - Gabriela Nunes (Atendimento),3150.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-11-05,Salário - Henrique Dias (Desenvolvedor Web),5880.00,saida,Folha de Pagamento,Conta Corrente,realizado
+2026-11-06,Consultoria de marketing - Padaria Trigo Dourado,3150.00,entrada,Consultorias,Conta Corrente,realizado
+2026-11-06,Retainer mensal - Jardim Sabor Restaurante,4030.00,entrada,Retainers,Conta Corrente,realizado
+2026-11-06,Material de escritório,122.04,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-11-06,Tarifas bancárias,31.78,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-11-09,Projeto Campanha de lançamento - Clínica Vida Plena,3800.00,entrada,Projetos,Conta Corrente,realizado
+2026-11-09,Retainer mensal - Escola Horizonte,4350.00,entrada,Retainers,Conta Corrente,realizado
+2026-11-09,Retainer mensal - Imobiliária Central,7310.00,entrada,Retainers,Conta Corrente,realizado
+2026-11-09,Assinatura Adobe Creative Cloud,2031.41,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-11-09,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-11-09,Freelancer Dev front-end - Paula R.,600.00,saida,Freelancers,Conta Corrente,realizado
+2026-11-09,LinkedIn Ads - campanha própria,2050.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-11-09,Manutenção e limpeza,438.78,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-11-09,Material de escritório,356.40,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-11-10,Retainer mensal - Kappa Engenharia,9750.00,entrada,Retainers,Conta Corrente,realizado
+2026-11-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-11-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,realizado
+2026-11-10,Correios e entregas,61.60,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-11-10,Correios e entregas,39.84,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-11-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,realizado
+2026-11-10,Transporte / Uber,111.83,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-11-12,Projeto Campanha de lançamento - Alfa Contabilidade (entrada 50%),3200.00,entrada,Projetos,Conta Corrente,realizado
+2026-11-12,Retainer mensal - Clínica Vida Plena,8900.00,entrada,Retainers,Conta Corrente,realizado
+2026-11-12,Retainer mensal - Hotel Brisa Mar,10600.00,entrada,Retainers,Conta Corrente,realizado
+2026-11-12,Almoço com cliente,201.16,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-11-12,Assinatura Notion,195.59,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-11-12,Assinatura Slack,301.49,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-11-12,Energia elétrica,526.47,saida,Contas Fixas,Conta Corrente,realizado
+2026-11-13,Projeto Branding - DeltaTech Soluções (entrega 50%),3750.00,entrada,Projetos,Conta Corrente,realizado
+2026-11-13,Retainer mensal - Bella Moda,5090.00,entrada,Retainers,Conta Corrente,realizado
+2026-11-16,Retainer mensal - Farmácia Popular Norte,3820.00,entrada,Retainers,Conta Corrente,realizado
+2026-11-16,Retainer mensal - Loja Nova Era,4770.00,entrada,Retainers,Conta Corrente,realizado
+2026-11-16,Assinatura Figma,555.72,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-11-16,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-11-16,Material de escritório,365.62,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-11-16,Material de escritório,216.08,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-11-16,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,realizado
+2026-11-17,LinkedIn Ads - campanha própria,1930.00,saida,Marketing e Anúncios,Cartão Corporativo,realizado
+2026-11-18,Assinatura Semrush,669.39,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-11-19,Material de escritório,182.21,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-11-19,Material de escritório,74.26,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-11-20,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-11-20,FGTS e INSS patronal,4599.00,saida,Encargos Trabalhistas,Conta Corrente,realizado
+2026-11-20,Freelancer Ilustrador - Paula R.,3500.00,saida,Freelancers,Conta Corrente,realizado
+2026-11-20,Simples Nacional (DAS),8959.15,saida,Impostos,Conta Corrente,realizado
+2026-11-23,Assinatura Zoom,223.26,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-11-23,Café e copa,150.04,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-11-23,Tarifas bancárias,39.29,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-11-24,Manutenção e limpeza,182.84,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-11-24,Material de escritório,317.06,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-11-25,Assinatura Hospedagem e Cloud,378.77,saida,Software e SaaS,Cartão Corporativo,realizado
+2026-11-25,Freelancer Videomaker - Lucas M.,2500.00,saida,Freelancers,Conta Corrente,realizado
+2026-11-26,Café e copa,63.13,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-11-26,Correios e entregas,81.73,saida,Despesas Operacionais,Conta Corrente,realizado
+2026-11-27,Mentoria de redes sociais - Jardim Sabor Restaurante,900.00,entrada,Consultorias,Conta Corrente,realizado
+2026-11-27,Manutenção e limpeza,406.31,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-11-30,Rendimento CDB reserva,328.24,entrada,Rendimentos,Reserva (CDB),realizado
+2026-11-30,Transporte / Uber,69.57,saida,Despesas Operacionais,Cartão Corporativo,realizado
+2026-12-07,Retainer mensal - Alfa Contabilidade,6890.00,entrada,Retainers,Conta Corrente,previsto
+2026-12-07,Retainer mensal - Imobiliária Central,7310.00,entrada,Retainers,Conta Corrente,previsto
+2026-12-07,Retainer mensal - Jardim Sabor Restaurante,4030.00,entrada,Retainers,Conta Corrente,previsto
+2026-12-07,Aluguel sala comercial,5016.00,saida,Aluguel e Condomínio,Conta Corrente,previsto
+2026-12-07,Salário - Ana Souza (Diretora Criativa),8925.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-07,Salário - Bruno Lima (Gestor de Tráfego),5460.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-07,Salário - Carla Mendes (Designer Sênior),4830.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-07,Salário - Diego Alves (Designer),3360.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-07,Salário - Elisa Rocha (Redatora),3780.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-07,Salário - Felipe Costa (Social Media),2940.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-07,Salário - Gabriela Nunes (Atendimento),3150.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-07,Salário - Henrique Dias (Desenvolvedor Web),5880.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-08,Assinatura Adobe Creative Cloud,1849.06,saida,Software e SaaS,Cartão Corporativo,previsto
+2026-12-08,Assinatura Google Workspace,420.00,saida,Software e SaaS,Cartão Corporativo,previsto
+2026-12-09,Retainer mensal - Escola Horizonte,4350.00,entrada,Retainers,Conta Corrente,previsto
+2026-12-10,Retainer mensal - Kappa Engenharia,9750.00,entrada,Retainers,Conta Corrente,previsto
+2026-12-10,Assinatura RD Station Marketing,1150.00,saida,Software e SaaS,Cartão Corporativo,previsto
+2026-12-10,Condomínio,780.00,saida,Aluguel e Condomínio,Conta Corrente,previsto
+2026-12-10,Honorários contábeis,950.00,saida,Serviços Contábeis,Conta Corrente,previsto
+2026-12-14,Projeto Campanha de lançamento - Alfa Contabilidade (entrega 50%),3150.00,entrada,Projetos,Conta Corrente,previsto
+2026-12-14,Retainer mensal - Bella Moda,5090.00,entrada,Retainers,Conta Corrente,previsto
+2026-12-14,Retainer mensal - Clínica Vida Plena,8900.00,entrada,Retainers,Conta Corrente,previsto
+2026-12-14,Retainer mensal - Farmácia Popular Norte,3820.00,entrada,Retainers,Conta Corrente,previsto
+2026-12-14,Retainer mensal - Hotel Brisa Mar,10600.00,entrada,Retainers,Conta Corrente,previsto
+2026-12-14,Assinatura Notion,182.74,saida,Software e SaaS,Cartão Corporativo,previsto
+2026-12-14,Assinatura Slack,312.09,saida,Software e SaaS,Cartão Corporativo,previsto
+2026-12-14,Energia elétrica,394.57,saida,Contas Fixas,Conta Corrente,previsto
+2026-12-15,Retainer mensal - Loja Nova Era,4770.00,entrada,Retainers,Conta Corrente,previsto
+2026-12-15,Assinatura Figma,529.56,saida,Software e SaaS,Cartão Corporativo,previsto
+2026-12-15,Internet fibra,289.90,saida,Contas Fixas,Conta Corrente,previsto
+2026-12-15,Telefonia,199.90,saida,Contas Fixas,Conta Corrente,previsto
+2026-12-18,Assinatura Semrush,676.00,saida,Software e SaaS,Cartão Corporativo,previsto
+2026-12-20,13º salário - Ana Souza,8925.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-20,13º salário - Bruno Lima,5460.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-20,13º salário - Carla Mendes,4830.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-20,13º salário - Diego Alves,3360.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-20,13º salário - Elisa Rocha,3780.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-20,13º salário - Felipe Costa,2940.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-20,13º salário - Gabriela Nunes,3150.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-20,13º salário - Henrique Dias,5880.00,saida,Folha de Pagamento,Conta Corrente,previsto
+2026-12-21,Assinatura Canva Pro,150.00,saida,Software e SaaS,Cartão Corporativo,previsto
+2026-12-21,FGTS e INSS patronal,9198.00,saida,Encargos Trabalhistas,Conta Corrente,previsto
+2026-12-21,Simples Nacional (DAS),6854.25,saida,Impostos,Conta Corrente,previsto
+2026-12-22,Assinatura Zoom,225.93,saida,Software e SaaS,Cartão Corporativo,previsto
+2026-12-25,Assinatura Hospedagem e Cloud,389.13,saida,Software e SaaS,Cartão Corporativo,previsto

@@ -1,0 +1,25 @@
+﻿data,empresa,descricao,categoria,conta,tipo,valor,status,cliente_fornecedor,forma_pagamento,observacoes
+2026-01-08,Aurora Soluções Digitais Ltda (Demo),Contrato Mensal - Cliente Alfa,Operacional,Banco Principal,receita,28500.0,Aprovado,Alfa Comércio S/A,PIX / Transferência,Parcela 01/12 referente à automação de relatórios.
+2026-01-19,Aurora Soluções Digitais Ltda (Demo),Servidor Cloud & Banco de Dados,Operacional,Banco Principal,despesa,9200.0,Pago,CloudBR Infraestrutura,Boleto Bancário,Ambiente de produção e backups automáticos.
+2026-02-05,Aurora Soluções Digitais Ltda (Demo),Implantação Bot WhatsApp - Beta,Operacional,Banco Principal,receita,31000.0,Aprovado,Clínica Beta Saúde,TED,Triagem automática e agendamento integrado.
+2026-02-17,Aurora Soluções Digitais Ltda (Demo),Campanha Tráfego & Vitrine,Marketing,Caixa,despesa,11500.0,Pago,Agência Impulso Digital,Cartão Corporativo,Anúncios B2B focados em automação.
+2026-03-10,Aurora Soluções Digitais Ltda (Demo),Consultoria BI & Dashboards,Operacional,Banco Principal,receita,34200.0,Aprovado,Distribuidora Gama,PIX / Transferência,Painel executivo de vendas e estoque.
+2026-03-24,Aurora Soluções Digitais Ltda (Demo),Pró-labore & Encargos Técnicos,Pessoal,Banco Principal,despesa,14800.0,Pago,Folha Interna,Transferência,Competência março/2026.
+2026-04-07,Aurora Soluções Digitais Ltda (Demo),Automação ERP - Grupo Delta,Operacional,Banco Principal,receita,29800.0,Aprovado,Grupo Delta Logística,Boleto Bancário,Conciliação automática de notas fiscais.
+2026-04-21,Aurora Soluções Digitais Ltda (Demo),Licenças API & Ferramentas,Operacional,Caixa,despesa,8900.0,Pago,Fornecedor SaaS Global,Cartão Corporativo,Assinaturas anuais rateadas.
+2026-05-09,Aurora Soluções Digitais Ltda (Demo),Recorrência Mensal - Carteira Ativa,Operacional,Banco Principal,receita,36500.0,Aprovado,Carteira B2B (4 clientes),PIX / Transferência,Suporte evolutivo e monitoramento.
+2026-05-22,Aurora Soluções Digitais Ltda (Demo),Produção de Vídeos & Portfólio,Marketing,Caixa,despesa,10400.0,Pago,Estúdio Frame,PIX / Transferência,Demonstrações comerciais sem dados sensíveis.
+2026-06-11,Aurora Soluções Digitais Ltda (Demo),Projeto Integração CRM - Épsilon,Operacional,Banco Principal,receita,39000.0,Aprovado,Épsilon Engenharia,TED,Entrega em 3 dias úteis com validação.
+2026-06-25,Aurora Soluções Digitais Ltda (Demo),Equipe & Encargos Semestrais,Pessoal,Banco Principal,despesa,16200.0,Pago,Folha Interna,Transferência,Fechamento do 1º semestre.
+2026-07-08,Aurora Soluções Digitais Ltda (Demo),Painel Financeiro - Zeta Varejo,Operacional,Banco Principal,receita,33400.0,Aprovado,Zeta Supermercados,PIX / Transferência,Fluxo de caixa multi-loja.
+2026-07-20,Aurora Soluções Digitais Ltda (Demo),Infraestrutura Cloud & Segurança,Operacional,Banco Principal,despesa,9800.0,Pago,CloudBR Infraestrutura,Boleto Bancário,"Firewall, SSL e auditoria de logs."
+2026-08-12,Aurora Soluções Digitais Ltda (Demo),Automação Planilhas - Ômega,Operacional,Banco Principal,receita,37800.0,Aprovado,Ômega Indústria,TED,Eliminação de 40h/mês de digitação manual.
+2026-08-26,Aurora Soluções Digitais Ltda (Demo),Campanha Captação Freelas B2B,Marketing,Caixa,despesa,12100.0,Pago,Agência Impulso Digital,Cartão Corporativo,Geração de leads qualificados.
+2026-09-10,Aurora Soluções Digitais Ltda (Demo),Manutenção & Novos Fluxos,Operacional,Banco Principal,receita,41200.0,Aprovado,Carteira B2B (5 clientes),PIX / Transferência,Contratos recorrentes ativos.
+2026-09-23,Aurora Soluções Digitais Ltda (Demo),Pró-labore & Consultoria Contábil,Pessoal,Banco Principal,despesa,15900.0,Pago,Folha & Contabilidade,Transferência,Rotina fiscal e folha mensal.
+2026-10-09,Aurora Soluções Digitais Ltda (Demo),Bot Atendimento + Painel - Sigma,Operacional,Banco Principal,receita,44500.0,Aprovado,Sigma Transportes,TED,Atendimento 24h integrado ao painel.
+2026-10-21,Aurora Soluções Digitais Ltda (Demo),Upgrade Servidores & Monitoramento,Operacional,Banco Principal,despesa,11300.0,Pago,CloudBR Infraestrutura,Boleto Bancário,Alta disponibilidade para fim de ano.
+2026-11-11,Aurora Soluções Digitais Ltda (Demo),Pacote Black Friday Automação,Operacional,Banco Principal,receita,48900.0,Aprovado,Varejo Express Ltda,PIX / Transferência,Relatórios em tempo real de pedidos.
+2026-11-24,Aurora Soluções Digitais Ltda (Demo),Mídia & Aquisição Q4,Marketing,Caixa,despesa,13600.0,Pago,Agência Impulso Digital,Cartão Corporativo,Campanha de encerramento anual.
+2026-12-10,Aurora Soluções Digitais Ltda (Demo),Fechamento Anual & Renovações,Operacional,Banco Principal,receita,52400.0,Aprovado,Carteira B2B Anual,TED,Renovação de contratos para 2027.
+2026-12-22,Aurora Soluções Digitais Ltda (Demo),"Equipe, 13º & Encargos Dezembro",Pessoal,Banco Principal,despesa,18400.0,Pago,Folha Interna,Transferência,Encerramento do exercício 2026.

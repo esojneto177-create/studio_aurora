@@ -1,0 +1,376 @@
+mes,categoria,valor_orcado
+2024-12,Aluguel e Condomínio,5600
+2024-12,Consultorias,4450
+2024-12,Contas Fixas,950
+2024-12,Despesas Operacionais,3250
+2024-12,Encargos Trabalhistas,7400
+2024-12,Equipamentos e Estrutura,850
+2024-12,Folha de Pagamento,63000
+2024-12,Freelancers,7500
+2024-12,Impostos,3250
+2024-12,Marketing e Anúncios,4600
+2024-12,Projetos,30500
+2024-12,Rendimentos,300
+2024-12,Retainers,34850
+2024-12,Serviços Contábeis,950
+2024-12,Software e SaaS,5850
+2025-01,Aluguel e Condomínio,5450
+2025-01,Consultorias,4300
+2025-01,Contas Fixas,950
+2025-01,Despesas Operacionais,3200
+2025-01,Encargos Trabalhistas,3700
+2025-01,Equipamentos e Estrutura,800
+2025-01,Folha de Pagamento,30500
+2025-01,Freelancers,6750
+2025-01,Impostos,5200
+2025-01,Marketing e Anúncios,4850
+2025-01,Projetos,31100
+2025-01,Rendimentos,300
+2025-01,Retainers,38450
+2025-01,Serviços Contábeis,950
+2025-01,Software e SaaS,5800
+2025-02,Aluguel e Condomínio,5550
+2025-02,Consultorias,4800
+2025-02,Contas Fixas,900
+2025-02,Despesas Operacionais,3250
+2025-02,Encargos Trabalhistas,3750
+2025-02,Equipamentos e Estrutura,800
+2025-02,Folha de Pagamento,30900
+2025-02,Freelancers,6450
+2025-02,Impostos,6750
+2025-02,Marketing e Anúncios,5050
+2025-02,Projetos,30900
+2025-02,Rendimentos,300
+2025-02,Retainers,41800
+2025-02,Serviços Contábeis,950
+2025-02,Software e SaaS,6150
+2025-03,Aluguel e Condomínio,5500
+2025-03,Consultorias,6400
+2025-03,Contas Fixas,1100
+2025-03,Despesas Operacionais,3300
+2025-03,Encargos Trabalhistas,3650
+2025-03,Equipamentos e Estrutura,900
+2025-03,Folha de Pagamento,30100
+2025-03,Freelancers,10250
+2025-03,Impostos,6900
+2025-03,Marketing e Anúncios,6450
+2025-03,Projetos,40950
+2025-03,Rendimentos,300
+2025-03,Retainers,52350
+2025-03,Serviços Contábeis,950
+2025-03,Software e SaaS,5650
+2025-04,Aluguel e Condomínio,5650
+2025-04,Consultorias,5200
+2025-04,Contas Fixas,1050
+2025-04,Despesas Operacionais,2950
+2025-04,Encargos Trabalhistas,3650
+2025-04,Equipamentos e Estrutura,800
+2025-04,Folha de Pagamento,30300
+2025-04,Freelancers,7600
+2025-04,Impostos,7200
+2025-04,Marketing e Anúncios,5550
+2025-04,Projetos,33950
+2025-04,Rendimentos,300
+2025-04,Retainers,52900
+2025-04,Serviços Contábeis,950
+2025-04,Software e SaaS,5850
+2025-05,Aluguel e Condomínio,5700
+2025-05,Consultorias,5000
+2025-05,Contas Fixas,1050
+2025-05,Despesas Operacionais,3100
+2025-05,Encargos Trabalhistas,3700
+2025-05,Equipamentos e Estrutura,900
+2025-05,Folha de Pagamento,31400
+2025-05,Freelancers,7150
+2025-05,Impostos,12000
+2025-05,Marketing e Anúncios,5450
+2025-05,Projetos,31500
+2025-05,Rendimentos,300
+2025-05,Retainers,58000
+2025-05,Serviços Contábeis,950
+2025-05,Software e SaaS,5800
+2025-06,Aluguel e Condomínio,5650
+2025-06,Consultorias,4600
+2025-06,Contas Fixas,1000
+2025-06,Despesas Operacionais,3100
+2025-06,Encargos Trabalhistas,4350
+2025-06,Equipamentos e Estrutura,950
+2025-06,Folha de Pagamento,36250
+2025-06,Freelancers,7350
+2025-06,Impostos,6700
+2025-06,Marketing e Anúncios,5100
+2025-06,Projetos,33900
+2025-06,Rendimentos,300
+2025-06,Retainers,62700
+2025-06,Serviços Contábeis,950
+2025-06,Software e SaaS,5950
+2025-07,Aluguel e Condomínio,5500
+2025-07,Consultorias,4450
+2025-07,Contas Fixas,900
+2025-07,Despesas Operacionais,2900
+2025-07,Encargos Trabalhistas,4400
+2025-07,Equipamentos e Estrutura,850
+2025-07,Folha de Pagamento,35900
+2025-07,Freelancers,7450
+2025-07,Impostos,6400
+2025-07,Marketing e Anúncios,4600
+2025-07,Projetos,28650
+2025-07,Rendimentos,250
+2025-07,Retainers,64550
+2025-07,Serviços Contábeis,950
+2025-07,Software e SaaS,6000
+2025-08,Aluguel e Condomínio,5350
+2025-08,Consultorias,4350
+2025-08,Contas Fixas,7250
+2025-08,Despesas Operacionais,2900
+2025-08,Encargos Trabalhistas,4300
+2025-08,Equipamentos e Estrutura,950
+2025-08,Folha de Pagamento,36650
+2025-08,Freelancers,5950
+2025-08,Impostos,7500
+2025-08,Marketing e Anúncios,4350
+2025-08,Projetos,26400
+2025-08,Rendimentos,300
+2025-08,Retainers,61300
+2025-08,Serviços Contábeis,950
+2025-08,Software e SaaS,5950
+2025-09,Aluguel e Condomínio,5450
+2025-09,Consultorias,5250
+2025-09,Contas Fixas,900
+2025-09,Despesas Operacionais,2800
+2025-09,Encargos Trabalhistas,4400
+2025-09,Equipamentos e Estrutura,800
+2025-09,Folha de Pagamento,36200
+2025-09,Freelancers,7750
+2025-09,Impostos,6900
+2025-09,Marketing e Anúncios,5100
+2025-09,Projetos,34400
+2025-09,Rendimentos,300
+2025-09,Retainers,71200
+2025-09,Serviços Contábeis,950
+2025-09,Software e SaaS,6050
+2025-10,Aluguel e Condomínio,5700
+2025-10,Consultorias,5300
+2025-10,Contas Fixas,1050
+2025-10,Despesas Operacionais,3150
+2025-10,Encargos Trabalhistas,4450
+2025-10,Equipamentos e Estrutura,800
+2025-10,Folha de Pagamento,36250
+2025-10,Freelancers,7700
+2025-10,Impostos,9300
+2025-10,Marketing e Anúncios,5400
+2025-10,Projetos,33100
+2025-10,Rendimentos,300
+2025-10,Retainers,61350
+2025-10,Serviços Contábeis,950
+2025-10,Software e SaaS,5800
+2025-11,Aluguel e Condomínio,5550
+2025-11,Consultorias,7000
+2025-11,Contas Fixas,900
+2025-11,Despesas Operacionais,3200
+2025-11,Encargos Trabalhistas,4400
+2025-11,Equipamentos e Estrutura,900
+2025-11,Folha de Pagamento,36900
+2025-11,Freelancers,9350
+2025-11,Impostos,9600
+2025-11,Marketing e Anúncios,6650
+2025-11,Projetos,41250
+2025-11,Rendimentos,300
+2025-11,Retainers,62300
+2025-11,Serviços Contábeis,950
+2025-11,Software e SaaS,6050
+2025-12,Aluguel e Condomínio,5500
+2025-12,Consultorias,4300
+2025-12,Contas Fixas,950
+2025-12,Despesas Operacionais,3200
+2025-12,Encargos Trabalhistas,8800
+2025-12,Equipamentos e Estrutura,900
+2025-12,Folha de Pagamento,71750
+2025-12,Freelancers,6500
+2025-12,Impostos,8950
+2025-12,Marketing e Anúncios,5250
+2025-12,Projetos,31600
+2025-12,Rendimentos,300
+2025-12,Retainers,62800
+2025-12,Serviços Contábeis,950
+2025-12,Software e SaaS,5800
+2026-01,Aluguel e Condomínio,5950
+2026-01,Consultorias,4200
+2026-01,Contas Fixas,1000
+2026-01,Despesas Operacionais,2950
+2026-01,Encargos Trabalhistas,4600
+2026-01,Equipamentos e Estrutura,950
+2026-01,Folha de Pagamento,37800
+2026-01,Freelancers,6800
+2026-01,Impostos,7400
+2026-01,Marketing e Anúncios,4450
+2026-01,Projetos,26950
+2026-01,Rendimentos,300
+2026-01,Retainers,66250
+2026-01,Serviços Contábeis,950
+2026-01,Software e SaaS,5900
+2026-02,Aluguel e Condomínio,5900
+2026-02,Consultorias,4450
+2026-02,Contas Fixas,1100
+2026-02,Despesas Operacionais,2850
+2026-02,Encargos Trabalhistas,4550
+2026-02,Equipamentos e Estrutura,800
+2026-02,Folha de Pagamento,38400
+2026-02,Freelancers,7400
+2026-02,Impostos,11900
+2026-02,Marketing e Anúncios,4800
+2026-02,Projetos,30500
+2026-02,Rendimentos,300
+2026-02,Retainers,66400
+2026-02,Serviços Contábeis,950
+2026-02,Software e SaaS,5950
+2026-03,Aluguel e Condomínio,5800
+2026-03,Consultorias,6950
+2026-03,Contas Fixas,1050
+2026-03,Despesas Operacionais,3000
+2026-03,Encargos Trabalhistas,4600
+2026-03,Equipamentos e Estrutura,900
+2026-03,Folha de Pagamento,38900
+2026-03,Freelancers,9150
+2026-03,Impostos,10200
+2026-03,Marketing e Anúncios,6600
+2026-03,Projetos,41450
+2026-03,Rendimentos,300
+2026-03,Retainers,64400
+2026-03,Serviços Contábeis,950
+2026-03,Software e SaaS,5850
+2026-04,Aluguel e Condomínio,5750
+2026-04,Consultorias,5350
+2026-04,Contas Fixas,950
+2026-04,Despesas Operacionais,3100
+2026-04,Encargos Trabalhistas,4700
+2026-04,Equipamentos e Estrutura,850
+2026-04,Folha de Pagamento,39050
+2026-04,Freelancers,7500
+2026-04,Impostos,11150
+2026-04,Marketing e Anúncios,5800
+2026-04,Projetos,32550
+2026-04,Rendimentos,300
+2026-04,Retainers,66600
+2026-04,Serviços Contábeis,950
+2026-04,Software e SaaS,5800
+2026-05,Aluguel e Condomínio,5800
+2026-05,Consultorias,5250
+2026-05,Contas Fixas,1000
+2026-05,Despesas Operacionais,3300
+2026-05,Encargos Trabalhistas,4600
+2026-05,Equipamentos e Estrutura,850
+2026-05,Folha de Pagamento,37950
+2026-05,Freelancers,7350
+2026-05,Impostos,8900
+2026-05,Marketing e Anúncios,5500
+2026-05,Projetos,32350
+2026-05,Rendimentos,300
+2026-05,Retainers,64650
+2026-05,Serviços Contábeis,900
+2026-05,Software e SaaS,6000
+2026-06,Aluguel e Condomínio,5800
+2026-06,Consultorias,4500
+2026-06,Contas Fixas,950
+2026-06,Despesas Operacionais,3300
+2026-06,Encargos Trabalhistas,4550
+2026-06,Equipamentos e Estrutura,800
+2026-06,Folha de Pagamento,38850
+2026-06,Freelancers,6800
+2026-06,Impostos,8800
+2026-06,Marketing e Anúncios,5500
+2026-06,Projetos,33700
+2026-06,Rendimentos,300
+2026-06,Retainers,65750
+2026-06,Serviços Contábeis,950
+2026-06,Software e SaaS,5900
+2026-07,Aluguel e Condomínio,5950
+2026-07,Consultorias,4400
+2026-07,Contas Fixas,950
+2026-07,Despesas Operacionais,3300
+2026-07,Encargos Trabalhistas,4550
+2026-07,Equipamentos e Estrutura,950
+2026-07,Folha de Pagamento,37850
+2026-07,Freelancers,7050
+2026-07,Impostos,8650
+2026-07,Marketing e Anúncios,4750
+2026-07,Projetos,32850
+2026-07,Rendimentos,300
+2026-07,Retainers,65750
+2026-07,Serviços Contábeis,950
+2026-07,Software e SaaS,6000
+2026-08,Aluguel e Condomínio,5850
+2026-08,Consultorias,4200
+2026-08,Contas Fixas,900
+2026-08,Despesas Operacionais,3250
+2026-08,Encargos Trabalhistas,4600
+2026-08,Equipamentos e Estrutura,800
+2026-08,Folha de Pagamento,39350
+2026-08,Freelancers,6400
+2026-08,Impostos,10850
+2026-08,Marketing e Anúncios,4100
+2026-08,Projetos,25650
+2026-08,Rendimentos,300
+2026-08,Retainers,66000
+2026-08,Serviços Contábeis,950
+2026-08,Software e SaaS,5800
+2026-09,Aluguel e Condomínio,5850
+2026-09,Consultorias,5050
+2026-09,Contas Fixas,950
+2026-09,Despesas Operacionais,3350
+2026-09,Encargos Trabalhistas,4550
+2026-09,Equipamentos e Estrutura,950
+2026-09,Folha de Pagamento,37650
+2026-09,Freelancers,7950
+2026-09,Impostos,9600
+2026-09,Marketing e Anúncios,5500
+2026-09,Projetos,36500
+2026-09,Rendimentos,350
+2026-09,Retainers,65850
+2026-09,Serviços Contábeis,950
+2026-09,Software e SaaS,6150
+2026-10,Aluguel e Condomínio,5900
+2026-10,Consultorias,5800
+2026-10,Contas Fixas,1050
+2026-10,Despesas Operacionais,3050
+2026-10,Encargos Trabalhistas,4650
+2026-10,Equipamentos e Estrutura,900
+2026-10,Folha de Pagamento,39100
+2026-10,Freelancers,8000
+2026-10,Impostos,12350
+2026-10,Marketing e Anúncios,5600
+2026-10,Projetos,36250
+2026-10,Rendimentos,300
+2026-10,Retainers,64700
+2026-10,Serviços Contábeis,950
+2026-10,Software e SaaS,5900
+2026-11,Aluguel e Condomínio,5700
+2026-11,Consultorias,7000
+2026-11,Contas Fixas,1000
+2026-11,Despesas Operacionais,2750
+2026-11,Encargos Trabalhistas,4650
+2026-11,Equipamentos e Estrutura,900
+2026-11,Folha de Pagamento,37950
+2026-11,Freelancers,10150
+2026-11,Impostos,8950
+2026-11,Marketing e Anúncios,7400
+2026-11,Projetos,45250
+2026-11,Rendimentos,300
+2026-11,Retainers,64200
+2026-11,Serviços Contábeis,950
+2026-11,Software e SaaS,6050
+2026-12,Aluguel e Condomínio,5850
+2026-12,Consultorias,4600
+2026-12,Contas Fixas,900
+2026-12,Despesas Operacionais,2800
+2026-12,Encargos Trabalhistas,9300
+2026-12,Equipamentos e Estrutura,900
+2026-12,Folha de Pagamento,78950
+2026-12,Freelancers,6500
+2026-12,Impostos,7050
+2026-12,Marketing e Anúncios,5200
+2026-12,Projetos,31650
+2026-12,Rendimentos,300
+2026-12,Retainers,66350
+2026-12,Serviços Contábeis,950
+2026-12,Software e SaaS,5850

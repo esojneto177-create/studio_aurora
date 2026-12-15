@@ -1,0 +1,6 @@
+﻿data;descricao;valor;tipo;categoria;conta;status
+15/03/2026;Pagamento cliente Alfa;4500,00;entrada;Serviços;Conta Corrente;realizado
+16/03/2026;Assinatura Google Workspace;420,00;saida;Software;Cartão Corporativo;realizado
+20/03/2026;Aluguel do escritório;4800,00;saida;Aluguel;Conta Corrente;realizado
+05/04/2026;Projeto site Bella Moda;7500,00;entrada;;Conta Corrente;previsto
+10/04/2026;Honorários contábeis;950,00;saida;;Conta Corrente;previsto
